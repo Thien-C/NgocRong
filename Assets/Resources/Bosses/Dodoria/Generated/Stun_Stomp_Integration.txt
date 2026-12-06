@@ -1,0 +1,20 @@
+Dodoria animation inventory and integration addendum
+
+The original Generated frames and six existing Animation Clips were retained. No existing Sprite, clip, sheet, or controller GUID was replaced. The Stun and Stomp frames and Shockwave/Dust effect frames were copied from Review/Frames into this folder as new assets; their Review source files remain intact.
+
+Runtime animation groups in Generated:
+Idle 5; Move 5; Charge Rush 3; Energy Beam 4; Hurt 3; Dying 5; Stun 5; Stomp 6; Shockwave 2; Dust 3.
+Horizontal sheets: idle_sheet, move_sheet, charge_sheet, beam_sheet, hurt_sheet, dying_sheet, stun_sheet, stomp_sheet, effects_sheet.
+
+Animation assets in Assets/Animation/Dodoria:
+Existing clips retained: Idle, Move, Charge, Beam, Hurt, Dying.
+New clips: Stun (loop), Stomp (one shot), Shockwave (loop), Dust (one shot).
+The existing Dodoria.controller was extended with only the four missing states. Level_02 continues to reference the same controller GUID.
+
+Gameplay integration:
+- Wall-crash Stun remains timed by wallStunDuration=3 seconds and animates its five frames while that timer runs.
+- Stomp frame 3 is the first foot-contact pose. Damage, Dust, and both Shockwaves begin at 3/8 second after the Stomp clip starts, synchronized to that frame.
+- Both Shockwaves spawn at Dodoria's x position and move outward at 6.4 units/second in opposite directions.
+- The Level 2 setup tool assigns the same Dodoria Animator Controller when it creates the boss.
+
+Old root-level Dodoria PNGs and the earlier preview sheets remain preserved. Review remains the source and visual audit copy.

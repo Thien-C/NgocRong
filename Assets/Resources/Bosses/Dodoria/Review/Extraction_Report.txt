@@ -1,0 +1,11 @@
+Dodoria Stun/Stomp review extraction
+Source reference: Assets/Resources/Bosses/Dodoria/Dodoria_1.png (1536 x 1024 RGBA).
+The source alpha channel was retained; the reference background is already transparent. No character pixels were redrawn. Character frames were resized with nearest-neighbour sampling, using one uniform scale for all poses, onto 96 x 96 RGBA canvases with the existing Dodoria foot pivot (0.5, 0.0625).
+The largest connected subject component was used for character poses to exclude detached lettering and the floating stun stars. Beige impact dust pixels were removed from the lower part of Stomp poses where they overlapped the character. The five requested FX are separate frames and are not included as character frames.
+
+Rectangles are (x, y, width, height), origin at the top-left:
+Stun_0 (58,80,210,242); Stun_1 (330,82,225,240); Stun_2 (606,120,239,205); Stun_3 (899,140,235,180); Stun_4 (1207,92,225,226)
+Stomp_0 (15,430,215,249); Stomp_1 (264,428,224,246); Stomp_2 (520,438,220,243); Stomp_3 (760,458,198,204); Stomp_4 (1037,448,190,191); Stomp_5 (1321,418,193,240)
+Shockwave_0 (20,795,272,130); Shockwave_1 (321,790,321,133); Dust_0 (675,795,207,134); Dust_1 (859,724,362,206); Dust_2 (1260,710,256,214)
+
+These are review candidates only. They are not yet referenced by the runtime boss or Animator Controller. Inspect Preview_Stun.png, Preview_Stomp.png and Preview_Effects.png before approving integration.

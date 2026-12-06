@@ -1,0 +1,1211 @@
+fileFormatVersion: 2
+guid: 3370db81650ad114c95673589fd7169c
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 907180060966303384
+    second: FallingRock_0
+  - first:
+      213: 1938065099256695685
+    second: FallingRock_1
+  - first:
+      213: -7603387257893191898
+    second: FallingRock_2
+  - first:
+      213: 874010686499319050
+    second: FallingRock_3
+  - first:
+      213: 2778358696420113119
+    second: FallingRock_4
+  - first:
+      213: -5723676831871702989
+    second: FallingRock_5
+  - first:
+      213: 4131660796094684121
+    second: FallingRock_6
+  - first:
+      213: 1299816117422231029
+    second: FallingRock_7
+  - first:
+      213: -294977577628213394
+    second: FallingRock_8
+  - first:
+      213: 7248077085973353854
+    second: FallingRock_9
+  - first:
+      213: -8749196052890801633
+    second: FallingRock_10
+  - first:
+      213: 5625810834269972682
+    second: FallingRock_11
+  - first:
+      213: -2517504933169226206
+    second: FallingRock_12
+  - first:
+      213: 8413458066306071821
+    second: FallingRock_13
+  - first:
+      213: 4398875220213095256
+    second: FallingRock_14
+  - first:
+      213: -5037869754275854489
+    second: FallingRock_15
+  - first:
+      213: -2280108581845188360
+    second: FallingRock_16
+  - first:
+      213: 1487220763618208452
+    second: FallingRock_17
+  - first:
+      213: 7650302825621376026
+    second: FallingRock_18
+  - first:
+      213: -3092924229579361780
+    second: FallingRock_19
+  - first:
+      213: 8634713523915023659
+    second: FallingRock_20
+  - first:
+      213: -3356778392608840846
+    second: FallingRock_21
+  - first:
+      213: -1558603271273093851
+    second: FallingRock_22
+  - first:
+      213: -536891639544565973
+    second: FallingRock_23
+  - first:
+      213: 2555901603141562928
+    second: FallingRock_24
+  - first:
+      213: 1769210429780715863
+    second: FallingRock_25
+  - first:
+      213: 7364127567851995703
+    second: FallingRock_26
+  - first:
+      213: -7259858381016813319
+    second: FallingRock_27
+  - first:
+      213: -4557898861270300170
+    second: FallingRock_28
+  - first:
+      213: -8753937947839597845
+    second: FallingRock_29
+  - first:
+      213: 7345208555447024879
+    second: FallingRock_30
+  - first:
+      213: -7086969764755192900
+    second: FallingRock_31
+  - first:
+      213: 1703359192686327952
+    second: FallingRock_32
+  - first:
+      213: -4573162015233743797
+    second: FallingRock_33
+  - first:
+      213: -5766293936807116487
+    second: FallingRock_34
+  - first:
+      213: 621344949872915031
+    second: FallingRock_35
+  - first:
+      213: 3524105500049043748
+    second: FallingRock_36
+  - first:
+      213: -3634208581919489425
+    second: FallingRock_37
+  - first:
+      213: -5756390005401344795
+    second: FallingRock_38
+  - first:
+      213: 3196892031171906769
+    second: FallingRock_39
+  - first:
+      213: -5036550386367391164
+    second: FallingRock_40
+  - first:
+      213: -7884457224834762531
+    second: FallingRock_41
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FallingRock_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 822
+        width: 138
+        height: 119
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 896b6318573f69c00800000000000000
+      internalID: 907180060966303384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_1
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 843
+        width: 170
+        height: 78
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58b07c080f365ea10800000000000000
+      internalID: 1938065099256695685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_2
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 899
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62f7b8bc2975b7690800000000000000
+      internalID: -7603387257893191898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_3
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 605
+        width: 186
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0defa2b61c112c00800000000000000
+      internalID: 874010686499319050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_4
+      rect:
+        serializedVersion: 2
+        x: 569
+        y: 587
+        width: 212
+        height: 322
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fdafcb69386be8620800000000000000
+      internalID: 2778358696420113119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_5
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 579
+        width: 250
+        height: 328
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 338672b2f3a6190b0800000000000000
+      internalID: -5723676831871702989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_6
+      rect:
+        serializedVersion: 2
+        x: 948
+        y: 901
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9db91a38a9b965930800000000000000
+      internalID: 4131660796094684121
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_7
+      rect:
+        serializedVersion: 2
+        x: 1053
+        y: 575
+        width: 286
+        height: 351
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fd87404fdfd90210800000000000000
+      internalID: 1299816117422231029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_8
+      rect:
+        serializedVersion: 2
+        x: 1057
+        y: 865
+        width: 19
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6fd3ccb47708ebf0800000000000000
+      internalID: -294977577628213394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_9
+      rect:
+        serializedVersion: 2
+        x: 1348
+        y: 865
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e75171e25b7569460800000000000000
+      internalID: 7248077085973353854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_10
+      rect:
+        serializedVersion: 2
+        x: 1359
+        y: 561
+        width: 280
+        height: 380
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f1aa13d8b8c949680800000000000000
+      internalID: -8749196052890801633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_11
+      rect:
+        serializedVersion: 2
+        x: 30
+        y: 638
+        width: 72
+        height: 127
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac8a43e9525e21e40800000000000000
+      internalID: 5625810834269972682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_12
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 551
+        width: 170
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22e97220a96001dd0800000000000000
+      internalID: -2517504933169226206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_13
+      rect:
+        serializedVersion: 2
+        x: 239
+        y: 613
+        width: 152
+        height: 194
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0d71dee88b92c470800000000000000
+      internalID: 8413458066306071821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_14
+      rect:
+        serializedVersion: 2
+        x: 1338
+        y: 761
+        width: 14
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85bd110e4b1fb0d30800000000000000
+      internalID: 4398875220213095256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_15
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 603
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76704b77624e51ab0800000000000000
+      internalID: -5037869754275854489
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_16
+      rect:
+        serializedVersion: 2
+        x: 547
+        y: 589
+        width: 15
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f04cc9435d6b50e0800000000000000
+      internalID: -2280108581845188360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_17
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 575
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca6c06a76ba3a410800000000000000
+      internalID: 1487220763618208452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_18
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 572
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1c445903e55b2a60800000000000000
+      internalID: 7650302825621376026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_19
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 100
+        width: 1486
+        height: 482
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c0239badcc9b315d0800000000000000
+      internalID: -3092924229579361780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_20
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 567
+        width: 18
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b25673a833aa4d770800000000000000
+      internalID: 8634713523915023659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_21
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 469
+        width: 90
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 273e7de36d35a61d0800000000000000
+      internalID: -3356778392608840846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_22
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 341
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5256106259abe5ae0800000000000000
+      internalID: -1558603271273093851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_23
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 249
+        width: 180
+        height: 175
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2fa11ef5e39c88f0800000000000000
+      internalID: -536891639544565973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_24
+      rect:
+        serializedVersion: 2
+        x: 579
+        y: 234
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 032ba1067f2687320800000000000000
+      internalID: 2555901603141562928
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_25
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 202
+        width: 21
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759eeff138f7d8810800000000000000
+      internalID: 1769210429780715863
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_26
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 236
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 732ca729103a23660800000000000000
+      internalID: 7364127567851995703
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_27
+      rect:
+        serializedVersion: 2
+        x: 1473
+        y: 224
+        width: 17
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f0b9df444dcf3b90800000000000000
+      internalID: -7259858381016813319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_28
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 0
+        width: 800
+        height: 230
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f983db62271fb0c0800000000000000
+      internalID: -4557898861270300170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_29
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 210
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be2753911d3c38680800000000000000
+      internalID: -8753937947839597845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_30
+      rect:
+        serializedVersion: 2
+        x: 1362
+        y: 224
+        width: 8
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fec749cb34c6fe560800000000000000
+      internalID: 7345208555447024879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_31
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 212
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb345dd1c8606ad90800000000000000
+      internalID: -7086969764755192900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_32
+      rect:
+        serializedVersion: 2
+        x: 1172
+        y: 161
+        width: 15
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 098f6f4392c83a710800000000000000
+      internalID: 1703359192686327952
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_33
+      rect:
+        serializedVersion: 2
+        x: 1340
+        y: 183
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44eea5706dd880c0800000000000000
+      internalID: -4573162015233743797
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_34
+      rect:
+        serializedVersion: 2
+        x: 1145
+        y: 159
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9318f1237320affa0800000000000000
+      internalID: -5766293936807116487
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_35
+      rect:
+        serializedVersion: 2
+        x: 1190
+        y: 155
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 752782c90f57f9800800000000000000
+      internalID: 621344949872915031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_36
+      rect:
+        serializedVersion: 2
+        x: 1350
+        y: 163
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4217c61e74328e030800000000000000
+      internalID: 3524105500049043748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_37
+      rect:
+        serializedVersion: 2
+        x: 1135
+        y: 41
+        width: 259
+        height: 111
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f624303bc82b09dc0800000000000000
+      internalID: -3634208581919489425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_38
+      rect:
+        serializedVersion: 2
+        x: 1573
+        y: 118
+        width: 20
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4a17be9c13d10b0800000000000000
+      internalID: -5756390005401344795
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_39
+      rect:
+        serializedVersion: 2
+        x: 1592
+        y: 123
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc474f4d54ad5c20800000000000000
+      internalID: 3196892031171906769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_40
+      rect:
+        serializedVersion: 2
+        x: 1405
+        y: 0
+        width: 226
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44a173fbb149a1ab0800000000000000
+      internalID: -5036550386367391164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FallingRock_41
+      rect:
+        serializedVersion: 2
+        x: 1630
+        y: 80
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd836fa7de7c49290800000000000000
+      internalID: -7884457224834762531
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FallingRock_0: 907180060966303384
+      FallingRock_1: 1938065099256695685
+      FallingRock_10: -8749196052890801633
+      FallingRock_11: 5625810834269972682
+      FallingRock_12: -2517504933169226206
+      FallingRock_13: 8413458066306071821
+      FallingRock_14: 4398875220213095256
+      FallingRock_15: -5037869754275854489
+      FallingRock_16: -2280108581845188360
+      FallingRock_17: 1487220763618208452
+      FallingRock_18: 7650302825621376026
+      FallingRock_19: -3092924229579361780
+      FallingRock_2: -7603387257893191898
+      FallingRock_20: 8634713523915023659
+      FallingRock_21: -3356778392608840846
+      FallingRock_22: -1558603271273093851
+      FallingRock_23: -536891639544565973
+      FallingRock_24: 2555901603141562928
+      FallingRock_25: 1769210429780715863
+      FallingRock_26: 7364127567851995703
+      FallingRock_27: -7259858381016813319
+      FallingRock_28: -4557898861270300170
+      FallingRock_29: -8753937947839597845
+      FallingRock_3: 874010686499319050
+      FallingRock_30: 7345208555447024879
+      FallingRock_31: -7086969764755192900
+      FallingRock_32: 1703359192686327952
+      FallingRock_33: -4573162015233743797
+      FallingRock_34: -5766293936807116487
+      FallingRock_35: 621344949872915031
+      FallingRock_36: 3524105500049043748
+      FallingRock_37: -3634208581919489425
+      FallingRock_38: -5756390005401344795
+      FallingRock_39: 3196892031171906769
+      FallingRock_4: 2778358696420113119
+      FallingRock_40: -5036550386367391164
+      FallingRock_41: -7884457224834762531
+      FallingRock_5: -5723676831871702989
+      FallingRock_6: 4131660796094684121
+      FallingRock_7: 1299816117422231029
+      FallingRock_8: -294977577628213394
+      FallingRock_9: 7248077085973353854
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

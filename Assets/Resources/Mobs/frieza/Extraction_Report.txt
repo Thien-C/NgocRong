@@ -1,0 +1,24 @@
+Source: Assets/Resources/Mobs/frieza/frieza.png (1536x1024, RGBA)
+Alpha extrema: (0, 254); original alpha retained except values below 14 set transparent.
+Frame source rectangles use top-left origin and half-open pixel coordinates.
+
+[EliteSoldier]
+Idle: 4 frames; canvas 98x132; source boxes [(33, 86, 130, 216), (157, 86, 255, 217), (276, 86, 371, 218), (399, 86, 493, 217)]
+Run: 4 frames; canvas 106x121; source boxes [(532, 100, 635, 217), (638, 103, 735, 217), (735, 97, 817, 218), (814, 97, 920, 217)]
+Shoot: 3 frames; canvas 130x124; source boxes [(988, 94, 1103, 218), (1132, 97, 1262, 219), (1276, 97, 1370, 218)]
+Hurt: 3 frames; canvas 100x119; source boxes [(28, 324, 121, 438), (143, 320, 241, 439), (275, 335, 375, 438)]
+  SOURCE LIMIT: requested 6, atlas contains 3 clearly labeled Hurt poses
+Dying: 4 frames; canvas 148x84; source boxes [(397, 354, 514, 438), (531, 356, 660, 438), (658, 382, 782, 438), (780, 385, 928, 437)]
+ShootEffect: 3 frame(s); canvas 108x97; source boxes [(958, 350, 1040, 405), (1034, 331, 1142, 428), (1155, 343, 1250, 406)]
+MuzzleFlash: 1 frame(s); canvas 45x44; source boxes [(1366, 120, 1411, 164)]
+Explosion: 1 frame(s); canvas 223x169; source boxes [(1294, 273, 1517, 442)]
+
+[RedTrooper]
+Idle: 4 frames; canvas 102x134; source boxes [(31, 602, 133, 733), (156, 603, 257, 736), (278, 602, 374, 736), (397, 602, 494, 733)]
+Run: 4 frames; canvas 109x127; source boxes [(527, 607, 636, 733), (639, 607, 744, 734), (741, 612, 841, 734), (839, 612, 934, 734)]
+Attack: 3 frames; canvas 146x133; source boxes [(981, 606, 1117, 734), (1128, 605, 1274, 738), (1350, 626, 1475, 734)]
+Hurt: 5 frames; canvas 106x121; source boxes [(29, 830, 122, 951), (155, 831, 244, 952), (282, 864, 373, 951), (402, 868, 508, 951), (534, 848, 626, 952)]
+Dying: 2 frames; canvas 155x64; source boxes [(635, 888, 765, 952), (776, 899, 931, 951)]
+  SOURCE LIMIT: requested 4, atlas contains 2 clearly distinct Dying poses
+MeleeEffect: 1 frame(s); canvas 255x121; source boxes [(997, 835, 1252, 956)]
+DeathEffect: 1 frame(s); canvas 212x130; source boxes [(1298, 824, 1510, 954)]

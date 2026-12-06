@@ -1,0 +1,39 @@
+Source: Assets/Resources/Hazards/FallingRock.png
+Source actually present in project at: Assets/Resources/Hazards/FallingRock.png (the project uses Hazards plural)
+Source image: 1672x941 RGBA; alpha channel range 0..255; transparency retained from the source.
+Cropping origin: top-left; pixel regions below are half-open (left, top, right, bottom). Transparent padding of 2 pixels is retained around cropped content.
+
+Falling rock source poses (the atlas has one distinct pose per size, not multi-pose fall cycles):
+Falling_Small_0: ROI (35,180,96,264), output 61x84.
+Falling_Medium_0: ROI (132,154,220,267), output 83x109.
+Falling_Large_0: ROI (835,105,982,319), output 147x214.
+The Falling_* clips hold these original source poses; no extra frames were synthesized.
+
+Rock_Impact frames (6):
+Rock_Impact_0: ROI (18,505,202,664), output 177x148.
+Rock_Impact_1: ROI (210,425,451,668), output 241x243.
+Rock_Impact_2: ROI (450,398,748,680), output 298x282.
+Rock_Impact_3: ROI (744,420,1025,680), output 281x260.
+Rock_Impact_4: ROI (1012,420,1338,682), output 326x262.
+Rock_Impact_5: ROI (1320,410,1668,684), output 342x274.
+
+Rock_Dust frames (6):
+Rock_Dust_0: ROI (15,700,327,908), output 312x199.
+Rock_Dust_1: ROI (335,690,635,906), output 300x216.
+Rock_Dust_2: ROI (632,715,884,906), output 252x191.
+Rock_Dust_3: ROI (878,720,1128,906), output 250x177.
+Rock_Dust_4: ROI (1125,720,1403,904), output 278x181.
+Rock_Dust_5: ROI (1400,730,1665,904), output 254x174.
+
+Separate rock fragments (3, source pieces cut from the atlas):
+Rock_Fragment_0: ROI (118,250,153,284), output 35x33.
+Rock_Fragment_1: ROI (170,278,210,313), output 40x31.
+Rock_Fragment_2: ROI (244,203,282,254), output 38x51.
+
+All generated textures use Sprite import, alpha transparency, Point filtering, no mipmaps, Uncompressed, and 80 pixels per unit. Animation clips:
+Falling_Small, Falling_Medium, Falling_Large: one source frame each, 10 FPS, looping.
+Rock_Impact: 6 frames, 12 FPS, one-shot.
+Rock_Dust: 6 frames, 10 FPS, one-shot.
+Animator Controller: FallingRock.controller, 5 states; script selects the state directly at runtime.
+
+Legacy Assets/Resources/Hazards/rock_0.png and rock_1.png were left unchanged. Level_02 contains a runtime FallingRockSpawner2D, not rock prefabs.

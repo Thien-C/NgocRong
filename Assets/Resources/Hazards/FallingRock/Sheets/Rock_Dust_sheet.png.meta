@@ -1,0 +1,363 @@
+fileFormatVersion: 2
+guid: d849e6440f5d6cb49975187667e1cd89
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9142128374077832233
+    second: Rock_Dust_sheet_0
+  - first:
+      213: 3275648184932767106
+    second: Rock_Dust_sheet_1
+  - first:
+      213: 3486788721097316620
+    second: Rock_Dust_sheet_2
+  - first:
+      213: 4620730506695455475
+    second: Rock_Dust_sheet_3
+  - first:
+      213: -7464279547891577089
+    second: Rock_Dust_sheet_4
+  - first:
+      213: -5515505350538195879
+    second: Rock_Dust_sheet_5
+  - first:
+      213: 630440266140706228
+    second: Rock_Dust_sheet_6
+  - first:
+      213: 943525602565881578
+    second: Rock_Dust_sheet_7
+  - first:
+      213: 5994725221616062876
+    second: Rock_Dust_sheet_8
+  - first:
+      213: 7175178456803564008
+    second: Rock_Dust_sheet_9
+  - first:
+      213: -1633826521262345206
+    second: Rock_Dust_sheet_10
+  - first:
+      213: -190999369742258034
+    second: Rock_Dust_sheet_11
+  - first:
+      213: -4217586568225078112
+    second: Rock_Dust_sheet_12
+  - first:
+      213: -6858361873272430679
+    second: Rock_Dust_sheet_13
+  - first:
+      213: 5831105397173063717
+    second: Rock_Dust_sheet_14
+  - first:
+      213: -8791492840894590851
+    second: Rock_Dust_sheet_15
+  - first:
+      213: -2158430415909206572
+    second: Rock_Dust_sheet_16
+  - first:
+      213: 347821150062902425
+    second: Rock_Dust_sheet_17
+  - first:
+      213: -66959340263668441
+    second: Rock_Dust_sheet_18
+  - first:
+      213: 1835854211946433801
+    second: Rock_Dust_sheet_19
+  - first:
+      213: 1511331835631684077
+    second: Rock_Dust_sheet_20
+  - first:
+      213: 4013802894537717526
+    second: Rock_Dust_sheet_21
+  - first:
+      213: -4098366655813489833
+    second: Rock_Dust_0
+  - first:
+      213: -2563755091435626627
+    second: Rock_Dust_1
+  - first:
+      213: 8680465146834338012
+    second: Rock_Dust_2
+  - first:
+      213: -6025159664005136258
+    second: Rock_Dust_3
+  - first:
+      213: 2601200697545183622
+    second: Rock_Dust_4
+  - first:
+      213: -8222526722703734446
+    second: Rock_Dust_5
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 80
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Rock_Dust_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75b6ee89d3daf17c0800000000000000
+      internalID: -4098366655813489833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock_Dust_1
+      rect:
+        serializedVersion: 2
+        x: 312
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7f51e3e356bb6cd0800000000000000
+      internalID: -2563755091435626627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock_Dust_2
+      rect:
+        serializedVersion: 2
+        x: 624
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd0483a5f05377870800000000000000
+      internalID: 8680465146834338012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock_Dust_3
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7046ff4535526ca0800000000000000
+      internalID: -6025159664005136258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock_Dust_4
+      rect:
+        serializedVersion: 2
+        x: 1248
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681ddaea042591420800000000000000
+      internalID: 2601200697545183622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Rock_Dust_5
+      rect:
+        serializedVersion: 2
+        x: 1560
+        y: 0
+        width: 312
+        height: 216
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2594611b287b3ed80800000000000000
+      internalID: -8222526722703734446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Rock_Dust_0: -4098366655813489833
+      Rock_Dust_1: -2563755091435626627
+      Rock_Dust_2: 8680465146834338012
+      Rock_Dust_3: -6025159664005136258
+      Rock_Dust_4: 2601200697545183622
+      Rock_Dust_5: -8222526722703734446
+      Rock_Dust_sheet_0: 9142128374077832233
+      Rock_Dust_sheet_1: 3275648184932767106
+      Rock_Dust_sheet_10: -1633826521262345206
+      Rock_Dust_sheet_11: -190999369742258034
+      Rock_Dust_sheet_12: -4217586568225078112
+      Rock_Dust_sheet_13: -6858361873272430679
+      Rock_Dust_sheet_14: 5831105397173063717
+      Rock_Dust_sheet_15: -8791492840894590851
+      Rock_Dust_sheet_16: -2158430415909206572
+      Rock_Dust_sheet_17: 347821150062902425
+      Rock_Dust_sheet_18: -66959340263668441
+      Rock_Dust_sheet_19: 1835854211946433801
+      Rock_Dust_sheet_2: 3486788721097316620
+      Rock_Dust_sheet_20: 1511331835631684077
+      Rock_Dust_sheet_21: 4013802894537717526
+      Rock_Dust_sheet_3: 4620730506695455475
+      Rock_Dust_sheet_4: -7464279547891577089
+      Rock_Dust_sheet_5: -5515505350538195879
+      Rock_Dust_sheet_6: 630440266140706228
+      Rock_Dust_sheet_7: 943525602565881578
+      Rock_Dust_sheet_8: 5994725221616062876
+      Rock_Dust_sheet_9: 7175178456803564008
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

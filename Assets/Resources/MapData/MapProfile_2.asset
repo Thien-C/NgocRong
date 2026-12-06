@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f46ce1099f5c40de87a531b4cebdac01, type: 3}
+  m_Name: MapProfile_2
+  m_EditorClassIdentifier: Assembly-CSharp::MapProfile
+  mapId: 2
+  mapSprite: {fileID: 21300000, guid: 3df5a78812744414a91eae02e623898c, type: 3}
+  tilesCsv: {fileID: 4900000, guid: d7fd8a8ccf40a264485565091ff3b1a3, type: 3}
+  stripBorderWalls: 0
+  nonSolidTileIds: 00000000i
+  groundOffsetY: 0
+  transitionWaypoints: []

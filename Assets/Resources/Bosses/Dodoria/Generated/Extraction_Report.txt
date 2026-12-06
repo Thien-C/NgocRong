@@ -1,0 +1,14 @@
+Dodoria atlas extraction report
+Source: Assets/Resources/Bosses/Dodoria/Dodoria.png (1536 x 1024 RGBA)
+The source atlas and the original, pre-existing PNG assets were left unchanged.
+Output frames are transparent 96 x 96 PNGs. Character pixels use nearest-neighbour resizing at a shared scale and align to a 6 px bottom pivot. Animation sheets are horizontal, 96 px per frame.
+
+Source rectangles use (x, y, width, height), origin at top-left:
+Idle: (14,64,134,153), (168,68,126,148), (315,68,123,145), (461,68,131,148), (617,67,131,149)
+Move: (788,70,138,159), (932,72,138,157), (1083,75,128,153), (1218,76,137,152), (1350,83,158,146)
+Charge Rush: (691,346,139,135), (876,347,151,132), (1350,351,141,130)
+Energy Beam: (21,590,132,157), (190,584,122,163), (382,580,133,167), (831,595,146,152)
+Hurt: (1008,575,146,179), (1179,573,148,180), (1353,595,147,160)
+Dying: (18,849,131,145), (169,848,136,146), (339,875,126,119), (483,891,170,104), (678,924,175,72)
+
+The fourth Charge Rush panel was excluded because the figure is substantially merged with its speed effect. No separate Stun poses or two distinct Stomp character poses are present in the atlas. Stun and Stomp frames/clips were not fabricated; legacy files remain untouched. Available clips/controller: Idle, Move, Charge, Beam, Hurt, Dying.
