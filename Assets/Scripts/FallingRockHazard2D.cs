@@ -8,11 +8,11 @@ public class FallingRockSpawner2D : MonoBehaviour
     [SerializeField] private float fallSpeed = 11.5f;
     [SerializeField] private int rockDamage = 18;
     [SerializeField] private float activationMargin = 7.5f;
-    [SerializeField] private float[] dropZoneXs = { -13.6f, -10.8f, -7.2f, -4.4f, 0.4f, 6.2f, 8.2f };
 
     private float nextWaveTime;
     private Transform playerTransform;
     private PlayerHealth2D playerHealth;
+    private SpriteRenderer activeMapBounds;
 
     private void Start()
     {
@@ -22,11 +22,12 @@ public class FallingRockSpawner2D : MonoBehaviour
 
     private void FindPlayer()
     {
-        PlayerHealth2D ph = FindAnyObjectByType<PlayerHealth2D>();
+        PlayerHealth2D ph = PlayerHealth2D.FindPlayer();
         if (ph != null)
         {
             playerHealth = ph;
             playerTransform = ph.transform;
+            ResolveActiveMapSettings();
         }
     }
 
@@ -41,52 +42,67 @@ public class FallingRockSpawner2D : MonoBehaviour
         if (playerHealth != null && playerHealth.IsDead)
             return;
 
+        ResolveActiveMapSettings();
+        if (activeMapBounds != null && !activeMapBounds.bounds.Contains(transform.position))
+            return;
+
         if (Time.time < nextWaveTime)
             return;
 
-        if (dropZoneXs == null || dropZoneXs.Length == 0)
-            return;
-
-        // Only drop boulders in zones reasonably near the player (never spamming offscreen)
         float px = playerTransform.position.x;
-        var candidates = new System.Collections.Generic.List<float>();
-        foreach (float x in dropZoneXs)
-        {
-            if (Mathf.Abs(x - px) <= activationMargin)
-                candidates.Add(x);
-        }
-
-        if (candidates.Count == 0)
+        float mapMinX = activeMapBounds != null ? activeMapBounds.bounds.min.x + 1.5f : px - activationMargin;
+        float mapMaxX = activeMapBounds != null ? activeMapBounds.bounds.max.x - 1.5f : px + activationMargin;
+        float minX = Mathf.Max(mapMinX, px - activationMargin);
+        float maxX = Mathf.Min(mapMaxX, px + activationMargin);
+        if (maxX < minX)
         {
             nextWaveTime = Time.time + 0.6f;
             return;
         }
 
         nextWaveTime = Time.time + waveInterval;
-        int rockCount = Mathf.Min(2, candidates.Count);
+        int rockCount = Random.Range(1, 3);
+        float spawnY = activeMapBounds != null ? activeMapBounds.bounds.max.y + 2f : 5.2f;
+        float rayStartY = activeMapBounds != null ? activeMapBounds.bounds.max.y + 1f : 1.5f;
+        float rayDistance = activeMapBounds != null ? activeMapBounds.bounds.size.y + 10f : 12f;
+        float fallbackLandY = activeMapBounds != null ? activeMapBounds.bounds.min.y : -8f;
+        float previousX = float.NegativeInfinity;
         for (int i = 0; i < rockCount; i++)
         {
-            int pick = Random.Range(0, candidates.Count);
-            float x = candidates[pick] + Random.Range(-0.45f, 0.45f);
-            candidates.RemoveAt(pick);
+            float x = Random.Range(minX, maxX);
+            for (int attempt = 0; attempt < 5 && Mathf.Abs(x - previousX) < 1.5f; attempt++)
+                x = Random.Range(minX, maxX);
+            previousX = x;
             float delay = i * 0.35f;
-            StartCoroutine(SpawnRockWithDelay(x, delay));
+            StartCoroutine(SpawnRockWithDelay(x, spawnY, rayStartY, rayDistance, fallbackLandY, delay));
         }
     }
 
-    private IEnumerator SpawnRockWithDelay(float worldX, float delay)
+    private void ResolveActiveMapSettings()
+    {
+        if (playerTransform == null)
+            return;
+
+        if (activeMapBounds != null && activeMapBounds.bounds.Contains(playerTransform.position))
+            return;
+
+        activeMapBounds = MapSceneHelper2D.FindMapBoundsRendererContaining(playerTransform.position);
+    }
+
+    private IEnumerator SpawnRockWithDelay(float worldX, float spawnY, float rayStartY,
+        float rayDistance, float fallbackLandY, float delay)
     {
         if (delay > 0f)
             yield return new WaitForSeconds(delay);
 
-        float landY = FindLandingY(worldX);
-        FallingRock2D.Spawn(worldX, 5.2f, landY, warningDuration, fallSpeed, rockDamage);
+        float landY = FindLandingY(worldX, rayStartY, rayDistance, fallbackLandY);
+        FallingRock2D.Spawn(worldX, spawnY, landY, warningDuration, fallSpeed, rockDamage);
     }
 
-    private static float FindLandingY(float worldX)
+    private static float FindLandingY(float worldX, float rayStartY, float rayDistance, float fallbackLandY)
     {
-        RaycastHit2D[] hits = Physics2D.RaycastAll(new Vector2(worldX, 1.5f), Vector2.down, 12f);
-        float highestY = -8.0f;
+        RaycastHit2D[] hits = Physics2D.RaycastAll(new Vector2(worldX, rayStartY), Vector2.down, rayDistance);
+        float highestY = fallbackLandY;
         foreach (RaycastHit2D hit in hits)
         {
             if (hit.collider == null || hit.collider.isTrigger)
@@ -209,6 +225,7 @@ public class FallingRock2D : MonoBehaviour
         }
 
         // 2. Rock falls from sky
+        GameAudio2D.Play(GameSfx2D.RockFall, 0.8f);
         GameObject boulderObj = new GameObject("BoulderBody");
         boulderObj.transform.SetParent(transform, false);
         boulderObj.transform.position = new Vector3(transform.position.x, startY, 0f);
@@ -222,11 +239,13 @@ public class FallingRock2D : MonoBehaviour
             rockAnimator.Play($"Falling_{rockSize}", 0, 0f);
         }
 
+        float fallVelocity = 0f;
         while (boulderObj.transform.position.y > landY + ContactOffset)
         {
             float dt = Time.deltaTime;
+            fallVelocity = Mathf.Min(fallSpeed, fallVelocity + 24f * dt);
             Vector3 p = boulderObj.transform.position;
-            p.y -= fallSpeed * dt;
+            p.y -= fallVelocity * dt;
             boulderObj.transform.position = p;
 
             CheckPlayerHit(p);
@@ -235,6 +254,7 @@ public class FallingRock2D : MonoBehaviour
 
         Destroy(warnRoot);
         Vector3 impactPosition = new Vector3(transform.position.x, landY, 0f);
+        GameAudio2D.Play(GameSfx2D.RockImpact, 0.9f);
         SpawnAnimatedEffect("RockImpactEffect", "Rock_Impact", impactPosition, GetImpactScale(),
             sharedImpactFrames, ImpactFps, 15);
         SpawnRockFragments(impactPosition);

@@ -1,3 +1,4 @@
+using System;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 #if ENABLE_INPUT_SYSTEM
@@ -11,6 +12,8 @@ public class LevelPortal2D : MonoBehaviour
         LoadTargetScene = 0,
         ShowNextLevelPlaceholder = 1
     }
+
+    public event Action OnPortalActivated;
 
     [SerializeField] private PortalMode portalMode = PortalMode.LoadTargetScene;
     [SerializeField] private string targetSceneName = "Level_02";
@@ -121,6 +124,7 @@ public class LevelPortal2D : MonoBehaviour
 
     private void ActivatePortal()
     {
+        OnPortalActivated?.Invoke();
         if (portalMode == PortalMode.LoadTargetScene && !string.IsNullOrEmpty(targetSceneName))
         {
             SceneManager.LoadScene(targetSceneName);

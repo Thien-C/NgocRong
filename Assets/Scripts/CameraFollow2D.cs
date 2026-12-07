@@ -10,6 +10,7 @@ public class CameraFollow2D : MonoBehaviour
     [SerializeField] private SpriteRenderer mapBoundsSource;
 
     private Vector3 velocity;
+    private bool hasSnappedToTarget;
 
     [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.AfterSceneLoad)]
     private static void EnsureCameraFollow()
@@ -37,7 +38,7 @@ public class CameraFollow2D : MonoBehaviour
     {
         if (target == null)
         {
-            PlayerController2D player = FindAnyObjectByType<PlayerController2D>();
+            PlayerController2D player = PlayerHealth2D.FindController();
             if (player != null)
                 target = player.transform;
         }
@@ -52,9 +53,14 @@ public class CameraFollow2D : MonoBehaviour
         if (target == null)
             return;
 
-        if (clampToMapBounds && mapBoundsSource == null)
+        if (clampToMapBounds &&
+            (mapBoundsSource == null || !mapBoundsSource.bounds.Contains(target.position)))
         {
-            mapBoundsSource = MapSceneHelper2D.FindActiveMapBoundsRenderer();
+            SpriteRenderer targetMap = MapSceneHelper2D.FindMapBoundsRendererContaining(target.position);
+            if (targetMap != null)
+                mapBoundsSource = targetMap;
+            else if (mapBoundsSource == null)
+                mapBoundsSource = MapSceneHelper2D.FindActiveMapBoundsRenderer();
             if (mapBoundsSource == null)
                 mapBoundsSource = FindAnyObjectByType<SpriteRenderer>();
         }
@@ -64,6 +70,12 @@ public class CameraFollow2D : MonoBehaviour
             destination.y = transform.position.y;
 
         destination = ClampToMap(destination);
+        if (!hasSnappedToTarget)
+        {
+            transform.position = destination;
+            hasSnappedToTarget = true;
+            return;
+        }
 
         Vector3 smoothed = Vector3.SmoothDamp(
             transform.position,

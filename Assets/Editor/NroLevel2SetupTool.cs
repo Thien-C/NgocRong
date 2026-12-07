@@ -148,7 +148,7 @@ public static class NroLevel2SetupTool
         SpriteRenderer dSr = dodoriaObj.AddComponent<SpriteRenderer>();
         dSr.sortingOrder = 5;
         dSr.flipX = true;
-        Sprite dPreview = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/Bosses/Dodoria/idle_0.png");
+        Sprite dPreview = AssetDatabase.LoadAssetAtPath<Sprite>("Assets/Resources/Bosses/Dodoria/Generated/idle_0.png");
         if (dPreview != null)
             dSr.sprite = dPreview;
         Animator dAnimator = dodoriaObj.AddComponent<Animator>();

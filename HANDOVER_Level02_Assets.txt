@@ -1,0 +1,109 @@
+HANDOVER — LEVEL_02 MOB, DODORIA VA FALLING ROCK ASSETS
+Updated: 2026-12-07
+Project: D:/Prj_game/NgocRong/NRo
+
+PURPOSE
+This note summarizes the Level_02 character and falling-rock asset work, where the source and runtime assets live, how the scripts load them, what was changed, what was tested, and which source frame gaps remain. The detailed cleanup audit for Mob + Dodoria is at:
+Assets/_Archive/Unused_Mobs_And_Boss/Asset_Audit_Level02.txt
+
+PROJECT STRUCTURE AND RESPONSIBILITIES
+
+1) Mobs
+Source atlas:
+- Assets/Resources/Mobs/frieza/frieza.png
+- Assets/Resources/Mobs/frieza/Extraction_Report.txt
+
+Processed assets:
+- Assets/Resources/Mobs/RedTrooper/Frames/ — per-frame character sprites.
+- Assets/Resources/Mobs/RedTrooper/Sheets/ — grouped sprite sheets.
+- Assets/Resources/Mobs/RedTrooper/Animations/ — Idle, Run, Attack, Hurt, Dying, MeleeEffect, DeathEffect clips and RedTrooper/RedTrooperEffects controllers.
+- Assets/Resources/Mobs/RedTrooper/Effects/ — melee and death visual effects.
+- Assets/Resources/Mobs/EliteSoldier/Frames/ — per-frame character sprites.
+- Assets/Resources/Mobs/EliteSoldier/Sheets/ — grouped sprite sheets.
+- Assets/Resources/Mobs/EliteSoldier/Animations/ — Idle, Run, Shoot, Hurt, Dying, ShootEffect, MuzzleFlash, Explosion clips and EliteSoldier/EliteSoldierEffects controllers.
+- Assets/Resources/Mobs/EliteSoldier/Effects/ — shoot, muzzle flash and explosion visual effects.
+
+Runtime integration:
+- Assets/Scripts/GravitySoldier2D.cs selects the character by SoldierRole, loads frame sequences through Resources paths, and uses the matching Animator Controller. MeleeCharger maps to RedTrooper; RangedBlaster maps to EliteSoldier.
+- Assets/Scripts/EnergyBolt2D.cs handles the ranged projectile and its impact visual.
+- Assets/Scenes/Level_02.unity contains six placed Soldier objects: three melee and three ranged.
+
+Current per-frame counts:
+- RedTrooper: Idle 4, Run 4, Attack 3, Hurt 5, Dying 2.
+- EliteSoldier: Idle 4, Run 4, Shoot 3, Hurt 3, Dying 4.
+- RedTrooper Dying has 2 source frames where the original request asked for 4. EliteSoldier Hurt has 3 where the request asked for 6. Do not make duplicate or invented frames to fill these gaps. The runtime clips use the available extracted frames.
+
+2) Boss Dodoria
+Original atlases retained:
+- Assets/Resources/Bosses/Dodoria/Dodoria.png
+- Assets/Resources/Bosses/Dodoria/Dodoria_1.png
+
+Processed character and effect assets:
+- Assets/Resources/Bosses/Dodoria/Generated/ — active per-frame PNGs, sprite sheets and extraction/integration notes.
+- Assets/Resources/Bosses/Dodoria/Review/ — review sheets, previews, per-frame Stun/Stomp/effect PNGs and extraction report; retained as reference assets.
+- Assets/Animation/Dodoria/ — Beam, Charge, Dust, Dying, Hurt, Idle, Move, Shockwave, Stomp and Stun clips plus Dodoria.controller.
+
+Generated frame counts:
+- Idle 5; Move 5; Charge Rush 3; Energy Beam 4; Hurt 3; Stun 5; Stomp 6; Dying 5.
+- Shockwave 2; Dust 3.
+- Character sheets use 96x96 frames, 42 pixels per unit, pivot (0.5, 6/96). Effect sprites retain their own required dimensions and pivots.
+
+Runtime integration:
+- Assets/Scripts/DodoriaBoss2D.cs loads the active character sequences from Resources/Bosses/Dodoria/Generated and plays the boss actions/effects. Stun/wall crash, Stomp damage, shockwave travel, beam and death behavior are in this script.
+- Stomp shockwaves are spawned as a left/right pair from the boss. Stomp damage is applied by the existing stomp logic. The gameplay logic and damage/HP values were not changed during the latest asset cleanup.
+- Assets/Editor/NroLevel2SetupTool.cs now assigns the Generated idle sprite when it recreates the Level_02 boss, so it does not restore the older root-level idle preview.
+
+3) Falling rock hazard
+Source atlas path in this project uses the plural folder name:
+- Assets/Resources/Hazards/FallingRock.png
+
+Processed assets:
+- Assets/Resources/Hazards/FallingRock/Frames/ — isolated falling rocks and effects.
+- Assets/Resources/Hazards/FallingRock/Sheets/ — sprite sheets.
+- Assets/Resources/Hazards/FallingRock/Animations/ — Falling_Small, Falling_Medium, Falling_Large, Rock_Impact, Rock_Dust and FallingRock.controller.
+- Assets/Resources/Hazards/FallingRock/Effects/ — fragment/effect sprites.
+- Assets/Resources/Hazards/FallingRock/Extraction_Report.txt — source crop report.
+- _FallingRock_review.jpg — checkerboard preview at the project root.
+
+Frame availability and behavior:
+- Small, Medium and Large each have one source falling pose. Their Falling clips hold the source pose; the atlas did not provide separate falling-cycle poses for each size.
+- Rock_Impact has 6 frames; Rock_Dust has 6 frames; Rock_Fragment has 3 isolated sprites.
+- Falling visuals are separate from gameplay hit testing. Impact/dust/fragments are visual-only and have no damage collider.
+- Assets/Scripts/FallingRockHazard2D.cs owns the Level_02 spawner and falling-rock visuals. Existing spawn cadence, warning, speed, damage, hit radius and selection logic were retained. Current configured values include waveInterval 3.6s, warningDuration 1.25s, fallSpeed 11.5, rockDamage 18, and the pre-existing 0.56 hit radius.
+- All three sizes use the current gameplay fall-speed and hit-radius settings; visual size variations do not independently change difficulty.
+
+ASSET CLEANUP AND PRESERVATION
+- Old mob frames were confirmed to have no remaining Resource.Load paths. Their six stale Level_02 scene preview GUIDs were replaced with the new Idle sprites before archiving.
+- Assets/Resources/Mobs/frieza_melee/ and frieza_ranged/ legacy frame exports were moved under Assets/_Archive/Unused_Mobs_And_Boss/. All 20 old PNGs and their PNG .meta files are retained there. Original folder-meta contents are retained as text files because Unity generated new folder metas at the archive path.
+- Thirteen unused root-level Dodoria frame exports (Beam 2, Charge 2, Hurt 1, Idle 2, Move 2, Stomp 2, Stun 2) and their .meta files were moved to Assets/_Archive/Unused_Mobs_And_Boss/Unused_Dodoria_Frame_Exports/ after checking GUID and direct resource-path references.
+- Total legacy exports archived: 33 PNGs and 33 corresponding PNG .meta files. The source mob/Dodoria atlases, Dodoria Generated, Dodoria Review, active clips/controllers and their GUIDs remain in place.
+- Do not move active PNGs out of Resources without updating every Resources.Load path and verifying all serialized references. Generated and Review stay at their current locations by design.
+
+LATEST LEVEL_02 CHANGES
+- Assets/Scenes/Level_02.unity: changed six mob preview sprite references and replaced Boss_Dodoria's embedded preview with the persistent Generated/idle_0 sprite. The scene was saved.
+- Assets/Scripts/DodoriaBoss2D.cs: changed only the preview resource path from the old root idle frame to Generated/idle_0; runtime generated frame sequences remain the same.
+- Assets/Editor/NroLevel2SetupTool.cs: changed the boss preview source to Generated/idle_0.
+- Assets/_Archive/Unused_Mobs_And_Boss/Asset_Audit_Level02.txt: file inventory, reference checks, archived assets and known frame limitations.
+- Mob gameplay/AI script and player scripts were not edited in the latest cleanup. No additional GameObjects were added to replace existing scene mobs.
+
+VERIFICATION ALREADY PERFORMED
+- Unity Edit Mode: Level_02 has 3 melee mobs, 3 ranged mobs and 1 Dodoria boss. All six mob preview references resolve to the correct new folders. Dodoria preview resolves to Generated/idle_0. Missing component count was 0; scene was clean after saving.
+- Unity asset loading: 25 of 25 Animation Clips loaded from the mob and Dodoria animation folders.
+- Unity Play Mode after archiving: all 6 live mob instances loaded sprites from their matching RedTrooper/EliteSoldier frame folders and the correct Animator Controller; Dodoria loaded its Generated sprite; Time.timeScale was 1.
+- Unity Console after the final Play Mode run: 0 Errors and 0 Warnings.
+- The Play Mode check validated startup and asset/controller loading. It did not force every Mob state or Dodoria attack pattern individually; a separate gameplay pass is still needed if exhaustive combat timing verification is required.
+
+HANDOVER NOTES / OPEN LIMITATIONS
+- The missing RedTrooper Dying and EliteSoldier Hurt frames are source-atlas/extraction limitations documented above. Keep the archive and originals; do not fabricate replacement art.
+- Falling rock Small/Medium/Large have one falling image each, not a multi-pose cycle. Impact and dust have full 6-frame clips; fragments are visual-only.
+- No object pool was present in the project when falling-rock effects were integrated. The implementation uses short-lived visual objects; if the hazard volume increases, profile before introducing pooling.
+- The slowdown checks made during hazard/mob Play Mode reported Time.timeScale=1. This handover does not claim a separate exhaustive project-wide slow-motion investigation.
+- No prefab rock asset was found during the falling-rock audit; Level_02 uses its scene spawner to create the hazard objects.
+
+Useful entry points for the next developer:
+- Mob visuals/AI: Assets/Scripts/GravitySoldier2D.cs
+- Sprite loader/cache: Assets/Scripts/SpriteLoader2D.cs
+- Dodoria gameplay and visuals: Assets/Scripts/DodoriaBoss2D.cs
+- Falling rock spawn and visuals: Assets/Scripts/FallingRockHazard2D.cs
+- Level scene: Assets/Scenes/Level_02.unity
+- Mob + Dodoria cleanup audit: Assets/_Archive/Unused_Mobs_And_Boss/Asset_Audit_Level02.txt

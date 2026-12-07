@@ -1,3 +1,4 @@
+using System.Collections;
 using UnityEngine;
 
 [RequireComponent(typeof(PlayerInputHandler2D))]
@@ -16,6 +17,8 @@ public class PlayerController2D : MonoBehaviour
     private PlayerStats2D stats;
     private Rigidbody2D body;
     private float stunnedUntil;
+    private Coroutine bossHitRoutine;
+    private bool dialogueLocked;
 
     public bool IsStunned => Time.time < stunnedUntil;
 
@@ -36,6 +39,12 @@ public class PlayerController2D : MonoBehaviour
 
         if (health.IsDead)
         {
+            if (bossHitRoutine != null)
+            {
+                StopCoroutine(bossHitRoutine);
+                bossHitRoutine = null;
+                movement.EndBossHitMotion();
+            }
             movement.StopFlying();
             movement.SetMovementLocked(true);
             combat.UpdateKiCharge(false);
@@ -44,6 +53,15 @@ public class PlayerController2D : MonoBehaviour
                 stats.ReviveAtSpawn();
                 movement.SetMovementLocked(false);
             }
+            return;
+        }
+
+        if (dialogueLocked)
+        {
+            movement.SetMovementLocked(true);
+            movement.SetInput(0f, false, false);
+            combat.UpdateKiCharge(false);
+            animator.Tick(0f, movement.Grounded, movement.IsFlying, false);
             return;
         }
 
@@ -108,6 +126,97 @@ public class PlayerController2D : MonoBehaviour
         if (body != null)
             body.linearVelocity = Vector2.zero;
         return true;
+    }
+
+    public void SetDialogueLocked(bool locked)
+    {
+        dialogueLocked = locked;
+        if (locked)
+        {
+            if (combat != null)
+                combat.CancelForStun();
+            if (movement != null)
+            {
+                movement.StopFlying();
+                movement.SetMovementLocked(true);
+            }
+            if (body != null)
+                body.linearVelocity = Vector2.zero;
+            return;
+        }
+
+        if (combat != null)
+            combat.SetStunLocked(false);
+        if (movement != null && !IsStunned && (health == null || !health.IsDead))
+            movement.SetMovementLocked(false);
+    }
+
+    public void RestoreControlAfterBossSequence()
+    {
+        dialogueLocked = false;
+        stunnedUntil = 0f;
+
+        if (bossHitRoutine != null)
+        {
+            StopCoroutine(bossHitRoutine);
+            bossHitRoutine = null;
+        }
+
+        if (combat != null)
+            combat.SetStunLocked(false);
+        if (movement != null)
+        {
+            movement.EndBossHitMotion();
+            movement.SetMovementLocked(health != null && health.IsDead);
+            movement.SetInput(0f, false, false);
+        }
+        if (body != null && health != null && health.IsDead)
+            body.linearVelocity = Vector2.zero;
+    }
+
+    public bool ApplyBossHitReaction(float horizontalDirection)
+    {
+        if (health == null)
+            health = GetComponent<PlayerHealth2D>();
+        if (health == null || health.IsDead || IsStunned)
+            return false;
+
+        stunnedUntil = Time.time + 2f;
+        if (combat != null)
+            combat.CancelForStun();
+        if (movement != null)
+        {
+            movement.StopFlying();
+            movement.SetMovementLocked(true);
+        }
+        if (body != null)
+            body.linearVelocity = Vector2.zero;
+        if (animator != null)
+            animator.PlayBossHitSequence();
+
+        float direction = Mathf.Abs(horizontalDirection) > 0.01f
+            ? Mathf.Sign(horizontalDirection)
+            : (movement != null ? movement.FacingDirection : 1f);
+        bossHitRoutine = StartCoroutine(BossHitMotionRoutine(direction));
+        return true;
+    }
+
+    private IEnumerator BossHitMotionRoutine(float direction)
+    {
+        yield return new WaitForSeconds(0.15f);
+        if (health == null || health.IsDead)
+        {
+            bossHitRoutine = null;
+            yield break;
+        }
+
+        if (movement != null)
+            movement.BeginBossHitMotion(new Vector2(direction * 2.4f, 9.3f));
+
+        yield return new WaitForSeconds(0.75f);
+        if (movement != null)
+            movement.EndBossHitMotion();
+        bossHitRoutine = null;
     }
 
     private T GetOrAdd<T>() where T : Component

@@ -21,6 +21,7 @@ public class PlayerCombat2D : MonoBehaviour
     private Sprite[] swingFrames;
     private Sprite impactSprite;
     private Sprite[] kameBallFrames;
+    private Sprite[] kameAuraFrames;
     private Sprite[] apeRoarFrames;
     private Sprite apeSmokeSprite;
     private Sprite moonSprite;
@@ -33,6 +34,8 @@ public class PlayerCombat2D : MonoBehaviour
     private Transform poolRoot;
     private KamehamehaBeam2D kameBeam;
     private GameObject kameChargeOrb;
+    private GameObject kameChargeAura;
+    private SpriteRenderer kameChargeAuraRenderer;
     private GameObject activeTransformMoon;
     private GameObject activeTransformSmoke;
     private float nextMeleeTime;
@@ -44,6 +47,8 @@ public class PlayerCombat2D : MonoBehaviour
 
     public void SetStunLocked(bool locked)
     {
+        if (locked && !stunLocked)
+            GameAudio2D.Play(GameSfx2D.Stun, 0.75f);
         stunLocked = locked;
         if (locked)
             CancelForStun();
@@ -58,6 +63,8 @@ public class PlayerCombat2D : MonoBehaviour
 
         if (kameChargeOrb != null)
             kameChargeOrb.SetActive(false);
+        if (kameChargeAura != null)
+            kameChargeAura.SetActive(false);
         if (kameBeam != null)
             kameBeam.gameObject.SetActive(false);
         if (activeTransformMoon != null)
@@ -97,6 +104,7 @@ public class PlayerCombat2D : MonoBehaviour
         swingFrames = SpriteLoader2D.LoadSequence("CombatFX/wind", 3, pixelsPerUnit, new Vector2(0.5f, 0.5f), false);
         impactSprite = SpriteLoader2D.LoadSprite("CombatFX/impact", pixelsPerUnit, new Vector2(0.5f, 0.5f), false);
         kameBallFrames = SpriteLoader2D.LoadSequence("Skills/kame_ball", 6, 220f, new Vector2(0.5f, 0.5f), false);
+        kameAuraFrames = SpriteLoader2D.LoadSequence("Skills/kame_aura", 7, 220f, new Vector2(0.5f, 0.5f), false);
         apeRoarFrames = SpriteLoader2D.LoadSequence("CombatFX/ape_roar", 2, 160f, new Vector2(0.5f, 0.5f), false);
         apeSmokeSprite = SpriteLoader2D.LoadSprite("Skills/ape_smoke", 150f, new Vector2(0.5f, 0.1f), false);
         moonSprite = SpriteLoader2D.LoadSprite("Skills/moon", 100f, new Vector2(0.5f, 0.5f), false);
@@ -120,6 +128,16 @@ public class PlayerCombat2D : MonoBehaviour
         SpriteRenderer orbSr = kameChargeOrb.AddComponent<SpriteRenderer>();
         orbSr.sortingOrder = spriteRenderer != null ? spriteRenderer.sortingOrder + 2 : 10;
         kameChargeOrb.SetActive(false);
+
+        if (kameAuraFrames != null && kameAuraFrames.Length > 0)
+        {
+            kameChargeAura = new GameObject("KameChargeAura");
+            kameChargeAura.transform.SetParent(transform, false);
+            kameChargeAura.transform.localPosition = new Vector3(0f, 0.48f, 0f);
+            kameChargeAuraRenderer = kameChargeAura.AddComponent<SpriteRenderer>();
+            kameChargeAuraRenderer.sortingOrder = spriteRenderer != null ? spriteRenderer.sortingOrder - 1 : 4;
+            kameChargeAura.SetActive(false);
+        }
     }
 
     private void OnDestroy()
@@ -154,6 +172,7 @@ public class PlayerCombat2D : MonoBehaviour
             return;
 
         nextMeleeTime = Time.time + 0.22f;
+        GameAudio2D.Play(GameSfx2D.PunchSwing, 0.78f);
         Sprite[] attackFrames = animator.ChooseRandomAttack();
         float duration = attackFrames.Length > 0 ? attackFrames.Length / animator.AttackFramesPerSecond : 0.25f;
         animator.PlayAttack(attackFrames, duration);
@@ -164,6 +183,7 @@ public class PlayerCombat2D : MonoBehaviour
         int damage = stats != null ? stats.MeleeDamage : 12;
         if (PerformMeleeHit(facingDirection, damage, out Vector3 impactPoint))
         {
+            GameAudio2D.Play(GameSfx2D.PunchHit, 0.75f);
             StartCoroutine(PlayImpactEffect(impactPoint));
             if (stats != null)
                 stats.AddPower(stats.IsApeForm ? 30 : 15);
@@ -220,6 +240,12 @@ public class PlayerCombat2D : MonoBehaviour
         if (stunLocked || IsBusy || IsChargingKi || stats == null)
             return;
 
+        if (GameProgress2D.AreAdvancedSkillsLocked)
+        {
+            NotifyLockedSkill("Hóa Khỉ sẽ được mở khóa sau các Boss tiếp theo.");
+            return;
+        }
+
         if (!stats.CanTransformApe())
         {
             string reason = stats.IsApeForm
@@ -239,6 +265,12 @@ public class PlayerCombat2D : MonoBehaviour
     {
         if (stunLocked || IsBusy || IsChargingKi || stats == null)
             return;
+
+        if (GameProgress2D.AreAdvancedSkillsLocked)
+        {
+            NotifyLockedSkill("Thái Dương Hạ San sẽ được mở khóa sau các Boss tiếp theo.");
+            return;
+        }
 
         if (!stats.CanCastSolarFlare())
         {
@@ -397,6 +429,7 @@ public class PlayerCombat2D : MonoBehaviour
     private IEnumerator KamehamehaRoutine(float facingDirection)
     {
         IsBusy = true;
+        GameAudio2D.Play(GameSfx2D.KameCharge, 0.85f);
         if (movement != null)
             movement.SetMovementLocked(true);
 
@@ -405,6 +438,9 @@ public class PlayerCombat2D : MonoBehaviour
         animator.PlaySkillState(PlayerAnimator2D.ActionOverride.KameCharge, chargeDuration, true);
         FloatingText2D.Spawn(transform.position + Vector3.up * (ape ? 2.1f : 1.25f), "KA...ME...HA...",
             new Color(0.45f, 0.92f, 1f, 1f), 22, 0.6f);
+
+        if (kameChargeAura != null)
+            kameChargeAura.SetActive(true);
 
         if (kameChargeOrb != null && kameBallFrames.Length > 0)
         {
@@ -420,17 +456,27 @@ public class PlayerCombat2D : MonoBehaviour
                 orbSr.sprite = kameBallFrames[f];
                 float s = Mathf.Lerp(0.25f, ape ? 0.8f : 0.55f, t / chargeDuration);
                 kameChargeOrb.transform.localScale = Vector3.one * s;
+                UpdateKameChargeAura(t, chargeDuration);
                 yield return null;
             }
             kameChargeOrb.SetActive(false);
         }
         else
         {
-            yield return new WaitForSeconds(chargeDuration);
+            float elapsed = 0f;
+            while (elapsed < chargeDuration)
+            {
+                elapsed += Time.deltaTime;
+                UpdateKameChargeAura(elapsed, chargeDuration);
+                yield return null;
+            }
         }
+        if (kameChargeAura != null)
+            kameChargeAura.SetActive(false);
 
         const float fireDuration = 0.46f;
         animator.PlaySkillState(PlayerAnimator2D.ActionOverride.KameFire, fireDuration, true);
+        GameAudio2D.Play(GameSfx2D.KameFire, 0.9f);
         Vector3 beamOrigin = transform.position + new Vector3(facingDirection * (ape ? 0.68f : 0.38f), ape ? 0.88f : 0.50f, 0f);
         int damage = stats != null ? stats.KameDamage : 55;
         yield return StartCoroutine(kameBeam.FireRoutine(beamOrigin, facingDirection, damage, stats));
@@ -439,6 +485,19 @@ public class PlayerCombat2D : MonoBehaviour
         if (movement != null)
             movement.SetMovementLocked(false);
         IsBusy = false;
+    }
+
+    private void UpdateKameChargeAura(float elapsed, float duration)
+    {
+        if (kameChargeAuraRenderer == null || kameAuraFrames == null || kameAuraFrames.Length == 0)
+            return;
+
+        float progress = Mathf.Clamp01(elapsed / duration);
+        int frame = Mathf.FloorToInt(progress * kameAuraFrames.Length * 2f) % kameAuraFrames.Length;
+        kameChargeAuraRenderer.sprite = kameAuraFrames[frame];
+        kameChargeAuraRenderer.color = new Color(0.72f, 0.93f, 1f, Mathf.Lerp(0.5f, 0.9f, progress));
+        float scale = Mathf.Lerp(0.8f, 1.35f, progress) + Mathf.Sin(elapsed * 24f) * 0.05f;
+        kameChargeAura.transform.localScale = Vector3.one * scale;
     }
 
     private bool PerformMeleeHit(float facingDirection, int damage, out Vector3 impactPoint)

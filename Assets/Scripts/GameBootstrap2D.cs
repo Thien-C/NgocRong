@@ -55,7 +55,7 @@ public class GameBootstrap2D : MonoBehaviour
 
     private static void EnsurePlayer(bool isLevel1)
     {
-        PlayerController2D existing = FindAnyObjectByType<PlayerController2D>();
+        PlayerController2D existing = PlayerHealth2D.FindController();
         if (existing != null)
             return;
 

@@ -19,4 +19,26 @@ public static class MapSceneHelper2D
 
         return null;
     }
+
+    public static SpriteRenderer FindMapBoundsRendererContaining(Vector3 position)
+    {
+        SpriteRenderer bestMatch = null;
+        float largestArea = 0f;
+
+        foreach (SpriteRenderer candidate in Object.FindObjectsByType<SpriteRenderer>())
+        {
+            if (!candidate.enabled || !candidate.bounds.Contains(position))
+                continue;
+
+            Vector3 size = candidate.bounds.size;
+            float area = size.x * size.y;
+            if (area <= largestArea)
+                continue;
+
+            bestMatch = candidate;
+            largestArea = area;
+        }
+
+        return bestMatch;
+    }
 }

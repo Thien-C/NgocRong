@@ -67,7 +67,7 @@ public class PlayerStatusHUD2D : MonoBehaviour
     private void BindPlayer()
     {
         if (playerHealth == null)
-            playerHealth = FindAnyObjectByType<PlayerHealth2D>();
+            playerHealth = PlayerHealth2D.FindPlayer();
         if (playerStats == null)
             playerStats = FindAnyObjectByType<PlayerStats2D>();
 

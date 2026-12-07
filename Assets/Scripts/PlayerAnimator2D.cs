@@ -45,6 +45,11 @@ public class PlayerAnimator2D : MonoBehaviour
     private Sprite[] auraBodyFrames;
     private Sprite[] auraGroundFrames;
 
+    private Sprite[][] bossHitFrames;
+    private static readonly float[] BossHitPhaseDurations = { 0.15f, 0.40f, 0.18f, 0.17f, 0.05f, 0.60f, 0.40f, 0.05f };
+    private bool bossHitSequenceActive;
+    private float bossHitSequenceTime;
+
     private Sprite[] activeOverrideFrames;
     private ActionOverride currentOverride = ActionOverride.None;
     private float overrideRemaining;
@@ -72,6 +77,8 @@ public class PlayerAnimator2D : MonoBehaviour
 
         auraBodyFrames = SpriteLoader2D.LoadSequence("Aura/aura_body", 4, 280f, new Vector2(0.5f, 0.15f), false);
         auraGroundFrames = SpriteLoader2D.LoadSequence("Aura/aura_ground", 4, 240f, new Vector2(0.5f, 0.35f), false);
+
+        LoadBossHitFrames();
 
         CreateAuraRenderers();
     }
@@ -189,10 +196,57 @@ public class PlayerAnimator2D : MonoBehaviour
         activeOverrideFrames = null;
     }
 
+    public void PlayBossHitSequence()
+    {
+        if (isApeForm)
+            return;
+
+        if (bossHitFrames == null || bossHitFrames.Length != BossHitPhaseDurations.Length)
+            LoadBossHitFrames();
+
+        for (int i = 0; i < bossHitFrames.Length; i++)
+        {
+            if (bossHitFrames[i] == null || bossHitFrames[i].Length == 0)
+                return;
+        }
+
+        currentOverride = ActionOverride.None;
+        activeOverrideFrames = null;
+        overrideRemaining = 0f;
+        animationTime = 0f;
+        bossHitSequenceTime = 0f;
+        bossHitSequenceActive = true;
+        if (spriteRenderer != null)
+            spriteRenderer.sprite = bossHitFrames[0][0];
+    }
+
+    private void LoadBossHitFrames()
+    {
+        bossHitFrames = new[]
+        {
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/hitreaction", 1, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/knockback", 3, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/flying", 3, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/falling", 1, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/groundimpact", 1, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/lyingdown", 7, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/gettingup", 3, KidPpu, KidPivot, false),
+            SpriteLoader2D.LoadSequence("NROPlayer/Knockback/Frames/recovery", 1, KidPpu, KidPivot, false)
+        };
+    }
+
     public void Tick(float horizontal, bool grounded, bool isFlying, bool isChargingKi)
     {
         if (spriteRenderer == null || activeSet == null)
             return;
+
+        if (bossHitSequenceActive)
+        {
+            TickBossHitSequence();
+            UpdateAura(false, false, false);
+            if (bossHitSequenceActive)
+                return;
+        }
 
         if (overrideRemaining > 0f)
         {
@@ -249,6 +303,36 @@ public class PlayerAnimator2D : MonoBehaviour
         }
 
         UpdateAura(isFlying, isChargingKi, currentOverride == ActionOverride.KameCharge);
+    }
+
+    private void TickBossHitSequence()
+    {
+        bossHitSequenceTime += Time.deltaTime;
+        float totalDuration = 0f;
+        for (int i = 0; i < BossHitPhaseDurations.Length; i++)
+            totalDuration += BossHitPhaseDurations[i];
+        if (bossHitSequenceTime >= totalDuration)
+        {
+            bossHitSequenceActive = false;
+            return;
+        }
+
+        float phaseStart = 0f;
+        for (int phase = 0; phase < bossHitFrames.Length; phase++)
+        {
+            float duration = BossHitPhaseDurations[phase];
+            if (bossHitSequenceTime < phaseStart + duration)
+            {
+                Sprite[] frames = bossHitFrames[phase];
+                float phaseTime = Mathf.Clamp(bossHitSequenceTime - phaseStart, 0f, duration);
+                int frame = Mathf.Min(frames.Length - 1, Mathf.FloorToInt(phaseTime / duration * frames.Length));
+                spriteRenderer.sprite = frames[frame];
+                return;
+            }
+            phaseStart += duration;
+        }
+
+        bossHitSequenceActive = false;
     }
 
     private void UpdateAura(bool isFlying, bool isChargingKi, bool isKameCharging)

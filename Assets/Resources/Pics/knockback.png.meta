@@ -1,0 +1,656 @@
+fileFormatVersion: 2
+guid: a9deab46523f51e4caf2d167fa6038c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2928744016037050904
+    second: knockback_0
+  - first:
+      213: 7461208997203385897
+    second: knockback_1
+  - first:
+      213: 133965259127610253
+    second: knockback_2
+  - first:
+      213: 7533693154078239480
+    second: knockback_3
+  - first:
+      213: 7505610491820698314
+    second: knockback_4
+  - first:
+      213: -3946624477989686289
+    second: knockback_5
+  - first:
+      213: 4969004558846725920
+    second: knockback_6
+  - first:
+      213: -4645318624581649600
+    second: knockback_7
+  - first:
+      213: 8981913820840670281
+    second: knockback_8
+  - first:
+      213: -4749257698886015157
+    second: knockback_9
+  - first:
+      213: 3800809231826934024
+    second: knockback_10
+  - first:
+      213: 8460126118217440824
+    second: knockback_11
+  - first:
+      213: -9122906140464678535
+    second: knockback_12
+  - first:
+      213: 6713470870764384367
+    second: knockback_13
+  - first:
+      213: -9044025497343350496
+    second: knockback_14
+  - first:
+      213: 749878583473890308
+    second: knockback_15
+  - first:
+      213: -73778712894661538
+    second: knockback_16
+  - first:
+      213: 5446813599038479120
+    second: knockback_17
+  - first:
+      213: -4635334522959259384
+    second: knockback_18
+  - first:
+      213: -261101327496324690
+    second: knockback_19
+  - first:
+      213: -2935757280019353699
+    second: knockback_20
+  - first:
+      213: 4682068773273322860
+    second: knockback_21
+  - first:
+      213: 6362110701774226877
+    second: knockback_22
+  - first:
+      213: 3487860038320254960
+    second: knockback_23
+  - first:
+      213: -5464527221129201745
+    second: knockback_24
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: knockback_0
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 1165
+        width: 181
+        height: 194
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81a70f95a2df4a820800000000000000
+      internalID: 2928744016037050904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_1
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 1180
+        width: 180
+        height: 199
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e91414d0a8b8760800000000000000
+      internalID: 7461208997203385897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_2
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 1185
+        width: 190
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8b5b8281b0fbd100800000000000000
+      internalID: 133965259127610253
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_3
+      rect:
+        serializedVersion: 2
+        x: 888
+        y: 1188
+        width: 186
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fa20a7220e0d8860800000000000000
+      internalID: 7533693154078239480
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_4
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 932
+        width: 241
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acaea63d9f8492860800000000000000
+      internalID: 7505610491820698314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_5
+      rect:
+        serializedVersion: 2
+        x: 326
+        y: 889
+        width: 211
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe3309782f5ca39c0800000000000000
+      internalID: -3946624477989686289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 882
+        width: 188
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02f0b51c15375f440800000000000000
+      internalID: 4969004558846725920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_7
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 895
+        width: 181
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04bfd49a253888fb0800000000000000
+      internalID: -4645318624581649600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_8
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 624
+        width: 205
+        height: 116
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9443166280b26ac70800000000000000
+      internalID: 8981913820840670281
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_9
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 610
+        width: 201
+        height: 158
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b472c17194f371eb0800000000000000
+      internalID: -4749257698886015157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_10
+      rect:
+        serializedVersion: 2
+        x: 587
+        y: 613
+        width: 226
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 809d11adbdf2fb430800000000000000
+      internalID: 3800809231826934024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_11
+      rect:
+        serializedVersion: 2
+        x: 877
+        y: 610
+        width: 205
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83eda5f71e7686570800000000000000
+      internalID: 8460126118217440824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_12
+      rect:
+        serializedVersion: 2
+        x: 25
+        y: 337
+        width: 225
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dba6f8eb986136b43a522052354c583c
+      internalID: -9122906140464678535
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_13
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 333
+        width: 207
+        height: 94
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 59aac054adea4214e93e2661e473def2
+      internalID: 6713470870764384367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_14
+      rect:
+        serializedVersion: 2
+        x: 600
+        y: 334
+        width: 205
+        height: 96
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3baad91f93212df4180ee6793a3866df
+      internalID: -9044025497343350496
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_15
+      rect:
+        serializedVersion: 2
+        x: 868
+        y: 334
+        width: 221
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a60852116183f554585e4d1e927d99ff
+      internalID: 749878583473890308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_16
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 49
+        width: 157
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d746111d2cc4aad459a2a5c220b30608
+      internalID: -73778712894661538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_17
+      rect:
+        serializedVersion: 2
+        x: 344
+        y: 53
+        width: 170
+        height: 146
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7a8547bb1f0ab3642b2d60c0ad4687fb
+      internalID: 5446813599038479120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_18
+      rect:
+        serializedVersion: 2
+        x: 623
+        y: 55
+        width: 144
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2f02977a9ad9ad439c991659fc1619f
+      internalID: -4635334522959259384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: knockback_19
+      rect:
+        serializedVersion: 2
+        x: 902
+        y: 51
+        width: 141
+        height: 188
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ffaa778f205dec043b339be41f3c0a6e
+      internalID: -261101327496324690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b53869487ed0be04bbe959de0c47e9d4
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":280.0,"y":280.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      knockback_0: 2928744016037050904
+      knockback_1: 7461208997203385897
+      knockback_10: 3800809231826934024
+      knockback_11: 8460126118217440824
+      knockback_12: -9122906140464678535
+      knockback_13: 6713470870764384367
+      knockback_14: -9044025497343350496
+      knockback_15: 749878583473890308
+      knockback_16: -73778712894661538
+      knockback_17: 5446813599038479120
+      knockback_18: -4635334522959259384
+      knockback_19: -261101327496324690
+      knockback_2: 133965259127610253
+      knockback_3: 7533693154078239480
+      knockback_4: 7505610491820698314
+      knockback_5: -3946624477989686289
+      knockback_6: 4969004558846725920
+      knockback_7: -4645318624581649600
+      knockback_8: 8981913820840670281
+      knockback_9: -4749257698886015157
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

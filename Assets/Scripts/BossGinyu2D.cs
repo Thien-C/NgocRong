@@ -203,7 +203,7 @@ public class BossGinyu2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
     private void FindPlayer()
     {
-        PlayerHealth2D ph = FindAnyObjectByType<PlayerHealth2D>();
+        PlayerHealth2D ph = PlayerHealth2D.FindPlayer();
         if (ph != null)
         {
             playerHealth = ph;

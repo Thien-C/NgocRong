@@ -37,12 +37,14 @@ public class SpikePitHazard2D : MonoBehaviour
 
         if (!health.IsDead)
         {
+            PlayerStats2D stats = health.GetComponent<PlayerStats2D>();
             Transform playerTf = health.transform;
-            playerTf.position = safeRecoveryPoint;
+            Vector3 recoveryPoint = stats != null ? stats.RespawnPosition : safeRecoveryPoint;
+            playerTf.position = recoveryPoint;
             Rigidbody2D rb = playerTf.GetComponent<Rigidbody2D>();
             if (rb != null)
                 rb.linearVelocity = Vector2.zero;
-            FloatingText2D.Spawn(safeRecoveryPoint + Vector3.up * 1.1f, "Cẩn thận gai nhọn!",
+            FloatingText2D.Spawn(recoveryPoint + Vector3.up * 1.1f, "Cẩn thận gai nhọn!",
                 new Color(1f, 0.65f, 0.3f, 1f), 20);
         }
     }

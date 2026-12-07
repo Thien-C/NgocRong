@@ -21,6 +21,7 @@ public class PlayerMovement2D : MonoBehaviour
     private bool jumpRequested;
     private bool flyHeld;
     private bool movementLocked;
+    private bool bossHitMotionActive;
     private float flyHoverGraceRemaining;
 
     public bool Grounded { get; private set; } = true;
@@ -134,12 +135,33 @@ public class PlayerMovement2D : MonoBehaviour
             body.gravityScale = baseGravityScale;
     }
 
+    public void BeginBossHitMotion(Vector2 velocity)
+    {
+        StopFlying();
+        bossHitMotionActive = true;
+        if (body != null)
+            body.linearVelocity = velocity;
+    }
+
+    public void EndBossHitMotion()
+    {
+        bossHitMotionActive = false;
+        if (body != null)
+            body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+    }
+
     private void FixedUpdate()
     {
         RefreshGrounded();
 
         if (movementLocked)
         {
+            if (bossHitMotionActive)
+            {
+                if (Grounded && body.linearVelocity.y <= 0.15f)
+                    body.linearVelocity = new Vector2(0f, body.linearVelocity.y);
+                return;
+            }
             body.linearVelocity = IsFlying ? Vector2.zero : new Vector2(0f, body.linearVelocity.y);
             return;
         }

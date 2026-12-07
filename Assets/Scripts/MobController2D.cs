@@ -138,7 +138,7 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
     private void Start()
     {
         EnsureInitialized();
-        SnapToGround();
+        baseSkyY = transform.position.y;
         spawnPosition = transform.position;
         patrolTargetX = spawnPosition.x + Random.Range(-patrolRadius, patrolRadius);
         FindPlayer();
@@ -259,30 +259,9 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
         }
     }
 
-    private void SnapToGround()
-    {
-        baseSkyY = transform.position.y;
-        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position + Vector3.up * 6f, Vector2.down, 20f);
-        foreach (RaycastHit2D hit in hits)
-        {
-            if (hit.collider == null || hit.collider.isTrigger)
-                continue;
-            if (isAerial)
-            {
-                baseSkyY = hit.point.y + hoverHeight;
-                transform.position = new Vector3(transform.position.x, baseSkyY, transform.position.z);
-            }
-            else
-            {
-                transform.position = new Vector3(transform.position.x, hit.point.y + 0.02f, transform.position.z);
-            }
-            break;
-        }
-    }
-
     private void FindPlayer()
     {
-        PlayerHealth2D ph = FindAnyObjectByType<PlayerHealth2D>();
+        PlayerHealth2D ph = PlayerHealth2D.FindPlayer();
         if (ph != null)
         {
             playerHealth = ph;
@@ -345,7 +324,8 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
     {
         float targetY = baseSkyY;
         if (state == AIState.Chase && playerTransform != null)
-            targetY = Mathf.Clamp(playerTransform.position.y + 1.85f, baseSkyY - 0.6f, baseSkyY + 2.4f);
+            targetY = Mathf.Clamp(playerTransform.position.y + hoverHeight,
+                baseSkyY - 0.6f, baseSkyY + hoverHeight);
 
         targetY += Mathf.Sin(Time.time * 2.8f + spawnPosition.x) * 0.22f;
         Vector3 pos = transform.position;
@@ -450,6 +430,7 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
             if (playerTransform != null && playerHealth != null && !playerHealth.IsDead)
             {
                 Vector3 targetPos = playerTransform.position + Vector3.up * 0.45f;
+                GameAudio2D.Play(GameSfx2D.MobRangedShot, 0.78f);
                 StartCoroutine(LightningBoltRoutine(transform.position + Vector3.up * 0.25f, targetPos));
             }
         }
@@ -508,6 +489,7 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
         if (state == AIState.Dead || duration <= 0f)
             return;
 
+        bool wasStunned = state == AIState.Stunned && Time.time < stunnedUntil;
         if (actionRoutine != null)
         {
             StopCoroutine(actionRoutine);
@@ -516,6 +498,8 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
         stunnedUntil = Mathf.Max(stunnedUntil, Time.time + duration);
         state = AIState.Stunned;
+        if (!wasStunned)
+            GameAudio2D.Play(GameSfx2D.Stun, 0.75f);
         if (stunRenderer != null)
         {
             stunRenderer.gameObject.SetActive(true);
@@ -575,6 +559,7 @@ public class MobController2D : MonoBehaviour, IDamageable2D, IStunnable2D
             actionRoutine = null;
         }
 
+        GameAudio2D.Play(GameSfx2D.MobDeath, 0.85f);
         state = AIState.Dead;
         stunnedUntil = 0f;
         if (stunRenderer != null)

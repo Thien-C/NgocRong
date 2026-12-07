@@ -95,6 +95,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
     private float wallStunStartedAt;
     private float animTimer;
     private bool hasDied;
+    private bool combatEnabled = true;
     private int nextPatternIndex;
 
     private Transform playerTransform;
@@ -113,6 +114,26 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
     public event Action OnDefeated;
     public event Action<int, int> OnBossHealthChanged;
 
+    public void SetCombatEnabled(bool enabled)
+    {
+        if (hasDied)
+            return;
+
+        combatEnabled = enabled;
+        if (!enabled)
+        {
+            if (activeRoutine != null)
+            {
+                StopCoroutine(activeRoutine);
+                activeRoutine = null;
+            }
+            ClearActiveTelegraph();
+            state = BossState.Idle;
+        }
+        else
+            nextActionTime = Time.time + 1f;
+    }
+
     public void ConfigureArena(float minX, float maxX, float groundY)
     {
         arenaMinX = minX;
@@ -127,7 +148,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
             return;
         sr.sortingOrder = 5;
         sr.flipX = true;
-        Sprite preview = SpriteLoader2D.LoadSprite("Bosses/Dodoria/idle_0", DodoriaPpu, DodoriaPivot, false);
+        Sprite preview = SpriteLoader2D.LoadSprite("Bosses/Dodoria/Generated/idle_0", DodoriaPpu, DodoriaPivot, false);
         if (preview != null)
             sr.sprite = preview;
     }
@@ -195,7 +216,6 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
     private void Start()
     {
-        SnapToGround();
         spawnPosition = transform.position;
         floorY = spawnPosition.y;
         currentHealth = maxHealth;
@@ -218,21 +238,9 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
         FindPlayer();
     }
 
-    private void SnapToGround()
-    {
-        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position + Vector3.up * 2f, Vector2.down, 10f);
-        foreach (RaycastHit2D hit in hits)
-        {
-            if (hit.collider == null || hit.collider.isTrigger)
-                continue;
-                SetBossPosition(new Vector3(transform.position.x, hit.point.y + 0.02f, transform.position.z));
-            break;
-        }
-    }
-
     private void FindPlayer()
     {
-        PlayerHealth2D ph = FindAnyObjectByType<PlayerHealth2D>();
+        PlayerHealth2D ph = PlayerHealth2D.FindPlayer();
         if (ph != null)
         {
             playerHealth = ph;
@@ -270,6 +278,13 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
     {
         if (IsDead)
             return;
+
+        if (!combatEnabled)
+        {
+            state = BossState.Idle;
+            TickFrames(idleFrames, 2.5f);
+            return;
+        }
 
         if (playerTransform == null)
             FindPlayer();
@@ -472,15 +487,9 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
                 float playerBottomY = playerTransform.position.y;
                 if (dx <= 1.05f && playerBottomY <= floorY + 1.02f)
                 {
-                    int playerHealthBeforeHit = playerHealth.CurrentHealth;
-                    playerHealth.TakeDamage(chargeDamage);
+                    float knockbackDirection = Mathf.Sign(playerTransform.position.x - transform.position.x);
+                    DamagePlayerAndReact(chargeDamage, knockbackDirection);
                     dealtDamage = true;
-                    if (playerHealth.CurrentHealth < playerHealthBeforeHit)
-                    {
-                        PlayerController2D playerController = playerHealth.GetComponent<PlayerController2D>();
-                        if (playerController != null)
-                            playerController.ApplyStun(2f);
-                    }
                 }
             }
 
@@ -558,10 +567,11 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
         {
             float dx = Mathf.Abs(playerTransform.position.x - transform.position.x);
             if (dx <= 1.55f && playerTransform.position.y <= floorY + 0.85f)
-                playerHealth.TakeDamage(stompDamage);
+                DamagePlayerAndReact(stompDamage, Mathf.Sign(playerTransform.position.x - transform.position.x));
         }
 
         Vector3 stompOrigin = new Vector3(transform.position.x, floorY + 0.02f, 0f);
+        GameAudio2D.Play(GameSfx2D.Shockwave, 0.85f);
         SpawnStompEffectsAndWaves(stompOrigin);
 
         for (int burst = 1; burst < 3; burst++)
@@ -643,6 +653,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
     private IEnumerator MouthBeamRoutine()
     {
         state = BossState.Telegraph;
+        GameAudio2D.Play(GameSfx2D.BossBeamCharge, 0.8f);
         if (playerTransform != null)
         {
             float dx = playerTransform.position.x - transform.position.x;
@@ -680,6 +691,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
         // Fire active beam (single damage instance per cast!)
         state = BossState.Attack;
+        GameAudio2D.Play(GameSfx2D.BossBeamFire, 0.9f);
         SetSpriteFrame(beamFrames, 1);
 
         GameObject beamObj = new GameObject("DodoriaMouthBeamFX");
@@ -750,6 +762,21 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
         yield return new WaitForSeconds(0.25f);
     }
 
+    private void DamagePlayerAndReact(int damage, float knockbackDirection)
+    {
+        if (playerHealth == null || playerHealth.IsDead || damage <= 0)
+            return;
+
+        int healthBeforeHit = playerHealth.CurrentHealth;
+        playerHealth.TakeDamage(damage);
+        if (playerHealth.CurrentHealth >= healthBeforeHit)
+            return;
+
+        PlayerController2D playerController = playerHealth.GetComponent<PlayerController2D>();
+        if (playerController != null)
+            playerController.ApplyBossHitReaction(knockbackDirection);
+    }
+
     private void ApplyWallCrashStun(float duration)
     {
         bool alreadyStunned = state == BossState.Stunned && Time.time < stunnedUntil;
@@ -757,6 +784,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
         state = BossState.Stunned;
         if (!alreadyStunned)
         {
+            GameAudio2D.Play(GameSfx2D.Stun, 0.8f);
             wallStunStartedAt = Time.time;
             SetSpriteFrame(stunFrames, 0);
         }
@@ -770,7 +798,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
     public void Stun(float duration)
     {
-        if (IsDead || duration <= 0f)
+        if (IsDead || !combatEnabled || duration <= 0f)
             return;
 
         if (activeRoutine != null)
@@ -787,7 +815,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
     public void TakeDamage(int amount, Vector2 hitDirection)
     {
-        if (IsDead || amount <= 0)
+        if (IsDead || !combatEnabled || amount <= 0)
             return;
 
         currentHealth = Mathf.Max(0, currentHealth - amount);
@@ -829,6 +857,7 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
         if (hasDied)
             return;
         hasDied = true;
+        combatEnabled = false;
 
         if (activeRoutine != null)
         {
@@ -842,48 +871,120 @@ public class DodoriaBoss2D : MonoBehaviour, IDamageable2D, IStunnable2D
             stunStarsRenderer.gameObject.SetActive(false);
         if (bossCollider != null)
             bossCollider.enabled = false;
+        if (bossBody != null)
+        {
+            bossBody.linearVelocity = Vector2.zero;
+            bossBody.simulated = false;
+        }
         if (healthBarCanvas != null)
             healthBarCanvas.SetActive(false);
-
-        if (dyingFrames.Length > 0 && spriteRenderer != null)
-            spriteRenderer.sprite = dyingFrames[0];
-        else if (hurtSprite != null && spriteRenderer != null)
-            spriteRenderer.sprite = hurtSprite;
+        if (animator != null)
+            animator.enabled = false;
+        if (spriteRenderer != null)
+        {
+            spriteRenderer.enabled = true;
+            spriteRenderer.color = Color.white;
+        }
 
         LootDrop2D.Spawn(transform.position, LootDrop2D.LootType.Gold, 500);
         LootDrop2D.Spawn(transform.position + Vector3.right * 0.45f, LootDrop2D.LootType.SenzuBean, 2);
 
-        PlayerStats2D stats = FindAnyObjectByType<PlayerStats2D>();
+        PlayerHealth2D player = PlayerHealth2D.FindPlayer();
+        PlayerStats2D stats = player != null ? player.GetComponent<PlayerStats2D>() : null;
         if (stats != null)
             stats.AddPower(350);
 
-        FloatingText2D.Spawn(transform.position + Vector3.up * 2.0f, $"ĐÃ HẠ {bossName}!",
+        FloatingText2D.Spawn(transform.position + Vector3.up * 2.0f, $"\u0110\u00c3 H\u1ea0 {bossName}!",
             DodoriaTitleColor, 28, 1.8f);
 
-        OnDefeated?.Invoke();
-        StartCoroutine(FadeOutDeathRoutine());
+        StartCoroutine(DeathSequenceRoutine());
     }
 
-    private IEnumerator FadeOutDeathRoutine()
+    private IEnumerator DeathSequenceRoutine()
     {
-        float t = 0f;
-        const float fadeTime = 0.75f;
-        bool hasDyingClip = animator != null && animator.runtimeAnimatorController != null && dyingFrames.Length > 0;
-        if (hasDyingClip)
-            PlayAnimatorState("Dying");
-        while (t < fadeTime)
+        // The death clip is authored at 8 FPS; only its first four poses play before Dialogue 02.
+        for (int i = 0; i < 4 && i < dyingFrames.Length; i++)
         {
-            t += Time.deltaTime;
             if (spriteRenderer != null)
-            {
-                if (!hasDyingClip && dyingFrames.Length > 0)
-                    spriteRenderer.sprite = dyingFrames[Mathf.Min(dyingFrames.Length - 1, Mathf.FloorToInt(t / fadeTime * dyingFrames.Length))];
-                spriteRenderer.color = new Color(1f, 0.6f, 0.6f, Mathf.Lerp(1f, 0f, t / fadeTime));
-            }
-            yield return null;
+                spriteRenderer.sprite = dyingFrames[i];
+            yield return new WaitForSecondsRealtime(1f / 8f);
         }
+
+        if (dyingFrames.Length > 3 && spriteRenderer != null)
+            spriteRenderer.sprite = dyingFrames[3];
+
+        DodoriaDialogueUI2D dialogue = FindAnyObjectByType<DodoriaDialogueUI2D>();
+        if (dialogue != null)
+        {
+            DodoriaDialogueLine[] defeatedLines =
+            {
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Dodoria, "Kh\u00f4ng th\u1ec3 n\u00e0o... M\u1ed9t t\u00ean Saiyan... nh\u01b0 ng\u01b0\u01a1i... sao c\u00f3 th\u1ec3 m\u1ea1nh \u0111\u1ebfn v\u1eady...?"),
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Goku, "S\u1ee9c m\u1ea1nh kh\u00f4ng cho ng\u01b0\u01a1i quy\u1ec1n ch\u00e0 \u0111\u1ea1p l\u00ean m\u1ea1ng s\u1ed1ng c\u1ee7a ng\u01b0\u1eddi kh\u00e1c."),
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Dodoria, "Frieza... s\u1ebd kh\u00f4ng bao gi\u1edd tha th\u1ee9 cho ng\u01b0\u01a1i...!"),
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Goku, "V\u1eady th\u00ec h\u00e3y \u0111\u1ec3 h\u1eafn \u0111\u1ebfn. Ta s\u1ebd kh\u00f4ng l\u00f9i b\u01b0\u1edbc!")
+            };
+            yield return dialogue.PlaySequence(defeatedLines, true);
+        }
+
+        if (dyingFrames.Length > 4 && spriteRenderer != null)
+            spriteRenderer.sprite = dyingFrames[4];
+        yield return new WaitForSecondsRealtime(2f);
+
+        GameObject explosion = SpawnDeathExplosion();
         if (spriteRenderer != null)
             spriteRenderer.enabled = false;
+        if (bossBody != null)
+            bossBody.simulated = false;
+        if (explosion != null)
+            yield return PlayDeathExplosion(explosion);
+
+        if (dialogue != null)
+        {
+            DodoriaDialogueLine[] finalLines =
+            {
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Narrator, "Goku tung đòn kết liễu. Dodoria bị đánh bại và biến mất trong vụ nổ năng lượng."),
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Goku, "Mong r\u1eb1ng s\u1ebd kh\u00f4ng c\u00f2n ai ph\u1ea3i ch\u1ecbu \u0111au kh\u1ed5 v\u00ec nh\u1eefng k\u1ebb nh\u01b0 ng\u01b0\u01a1i n\u1eefa."),
+                new DodoriaDialogueLine(DodoriaDialogueSpeaker.Goku, "Nh\u01b0ng Frieza... c\u00f3 v\u1ebb nh\u01b0 \u0111\u00e2y m\u1edbi ch\u1ec9 l\u00e0 kh\u1edfi \u0111\u1ea7u.")
+            };
+            yield return dialogue.PlaySequence(finalLines);
+        }
+
+        OnDefeated?.Invoke();
+        Destroy(gameObject);
+    }
+
+    private GameObject SpawnDeathExplosion()
+    {
+        Sprite explosionSprite = SpriteLoader2D.LoadSprite("Mobs/EliteSoldier/Effects/explosion_0", 80f,
+            new Vector2(0.5f, 0.45f), false);
+        if (explosionSprite == null)
+            return null;
+
+        GameObject explosion = new GameObject("DodoriaDeathExplosion");
+        explosion.transform.position = transform.position;
+        explosion.transform.localScale = Vector3.one * 0.85f;
+        SpriteRenderer renderer = explosion.AddComponent<SpriteRenderer>();
+        renderer.sprite = explosionSprite;
+        renderer.sortingOrder = 14;
+        return explosion;
+    }
+
+    private IEnumerator PlayDeathExplosion(GameObject explosion)
+    {
+        SpriteRenderer renderer = explosion.GetComponent<SpriteRenderer>();
+        Vector3 startScale = explosion.transform.localScale;
+        const float duration = 0.7f;
+        float elapsed = 0f;
+        while (elapsed < duration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            float progress = Mathf.Clamp01(elapsed / duration);
+            explosion.transform.localScale = Vector3.Lerp(startScale, startScale * 1.4f, progress);
+            if (renderer != null)
+                renderer.color = new Color(1f, 1f, 1f, 1f - progress);
+            yield return null;
+        }
+        Destroy(explosion);
     }
 
     private void ClearActiveTelegraph()
@@ -1123,7 +1224,15 @@ public class DodoriaShockwave2D : MonoBehaviour
                 PlayerHealth2D ph = hit.GetComponentInParent<PlayerHealth2D>();
                 if (ph != null && !ph.IsDead)
                 {
+                    // Traveling waves are the ranged part of GroundStomp, so they share its reaction.
+                    int healthBeforeHit = ph.CurrentHealth;
                     ph.TakeDamage(damage);
+                    if (ph.CurrentHealth < healthBeforeHit)
+                    {
+                        PlayerController2D playerController = ph.GetComponent<PlayerController2D>();
+                        if (playerController != null)
+                            playerController.ApplyBossHitReaction(dir);
+                    }
                     hitPlayer = true;
                     break;
                 }

@@ -1,0 +1,2487 @@
+fileFormatVersion: 2
+guid: 763ff82779c9bd9419aef1f5f17f5069
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3296275918728221675
+    second: tileset_red_canyon_0
+  - first:
+      213: -4902908905885645954
+    second: tileset_red_canyon_1
+  - first:
+      213: -4596851879359489785
+    second: tileset_red_canyon_2
+  - first:
+      213: 6931624394667955218
+    second: tileset_red_canyon_3
+  - first:
+      213: 3322614190244385043
+    second: tileset_red_canyon_4
+  - first:
+      213: 6196408768400994851
+    second: tileset_red_canyon_5
+  - first:
+      213: -4021751105565963259
+    second: tileset_red_canyon_6
+  - first:
+      213: 4543823553496388627
+    second: tileset_red_canyon_7
+  - first:
+      213: -8653061172756509227
+    second: tileset_red_canyon_8
+  - first:
+      213: -644462090476983617
+    second: tileset_red_canyon_9
+  - first:
+      213: -7772010366491569506
+    second: tileset_red_canyon_10
+  - first:
+      213: 6692324686807887351
+    second: tileset_red_canyon_11
+  - first:
+      213: 396753344308597374
+    second: tileset_red_canyon_12
+  - first:
+      213: -7209957024575391015
+    second: tileset_red_canyon_13
+  - first:
+      213: -553377675043497765
+    second: tileset_red_canyon_14
+  - first:
+      213: 3818600237037225779
+    second: tileset_red_canyon_15
+  - first:
+      213: -6061283546275207247
+    second: tileset_red_canyon_16
+  - first:
+      213: 9016426445370360711
+    second: tileset_red_canyon_17
+  - first:
+      213: 2087656531507624707
+    second: tileset_red_canyon_18
+  - first:
+      213: 910615353197350084
+    second: tileset_red_canyon_19
+  - first:
+      213: 1706404158819840338
+    second: tileset_red_canyon_20
+  - first:
+      213: 7472810910338062264
+    second: tileset_red_canyon_21
+  - first:
+      213: -8736167204280946160
+    second: tileset_red_canyon_22
+  - first:
+      213: 8650215736094930814
+    second: tileset_red_canyon_23
+  - first:
+      213: 2685015214129464020
+    second: tileset_red_canyon_24
+  - first:
+      213: -3509207297632396153
+    second: tileset_red_canyon_25
+  - first:
+      213: -5224107401995927991
+    second: tileset_red_canyon_26
+  - first:
+      213: 5199526646419853710
+    second: tileset_red_canyon_27
+  - first:
+      213: 7743086443664432867
+    second: tileset_red_canyon_28
+  - first:
+      213: 8346742414825155226
+    second: tileset_red_canyon_29
+  - first:
+      213: 612087342105008321
+    second: tileset_red_canyon_30
+  - first:
+      213: -3193709615494507765
+    second: tileset_red_canyon_31
+  - first:
+      213: -4071265648555969960
+    second: tileset_red_canyon_32
+  - first:
+      213: -1600018440075402820
+    second: tileset_red_canyon_33
+  - first:
+      213: 5926383773388222526
+    second: tileset_red_canyon_34
+  - first:
+      213: -2012053001565683727
+    second: tileset_red_canyon_35
+  - first:
+      213: -1994016820345139867
+    second: tileset_red_canyon_36
+  - first:
+      213: 543458793095983667
+    second: tileset_red_canyon_37
+  - first:
+      213: -4151478894296675199
+    second: tileset_red_canyon_38
+  - first:
+      213: 5981606308618235241
+    second: tileset_red_canyon_39
+  - first:
+      213: 3575921363725798704
+    second: tileset_red_canyon_40
+  - first:
+      213: 5080064085634580798
+    second: tileset_red_canyon_41
+  - first:
+      213: -7640176348675665386
+    second: tileset_red_canyon_42
+  - first:
+      213: 4550172545762788753
+    second: tileset_red_canyon_43
+  - first:
+      213: -3674811711728751420
+    second: tileset_red_canyon_44
+  - first:
+      213: 5592458604006817210
+    second: tileset_red_canyon_45
+  - first:
+      213: -8787643003634116347
+    second: tileset_red_canyon_46
+  - first:
+      213: 5661604263643404392
+    second: tileset_red_canyon_47
+  - first:
+      213: -4596086828000621412
+    second: tileset_red_canyon_48
+  - first:
+      213: 4441621935188910041
+    second: tileset_red_canyon_49
+  - first:
+      213: -2126451912039421221
+    second: tileset_red_canyon_50
+  - first:
+      213: -3962876142212787559
+    second: tileset_red_canyon_51
+  - first:
+      213: -625615372233833867
+    second: tileset_red_canyon_52
+  - first:
+      213: 7197492394509873767
+    second: tileset_red_canyon_53
+  - first:
+      213: -2087275751285345905
+    second: tileset_red_canyon_54
+  - first:
+      213: -6004687424363664146
+    second: tileset_red_canyon_55
+  - first:
+      213: 4480686530913787272
+    second: tileset_red_canyon_56
+  - first:
+      213: 5943214855435705382
+    second: tileset_red_canyon_57
+  - first:
+      213: -8031876683744918610
+    second: tileset_red_canyon_58
+  - first:
+      213: 2144519059020570248
+    second: tileset_red_canyon_59
+  - first:
+      213: -767221232340536690
+    second: tileset_red_canyon_60
+  - first:
+      213: -7420007611459220064
+    second: tileset_red_canyon_61
+  - first:
+      213: -6546560753616843898
+    second: tileset_red_canyon_62
+  - first:
+      213: -5578242990501166377
+    second: tileset_red_canyon_63
+  - first:
+      213: 8764547494189678954
+    second: tileset_red_canyon_64
+  - first:
+      213: 7920166787360635891
+    second: tileset_red_canyon_65
+  - first:
+      213: -8437337596520039474
+    second: tileset_red_canyon_66
+  - first:
+      213: -5166747041296871920
+    second: tileset_red_canyon_67
+  - first:
+      213: 4625473275449688732
+    second: tileset_red_canyon_68
+  - first:
+      213: 4542008604196301271
+    second: tileset_red_canyon_69
+  - first:
+      213: 3774602745680653691
+    second: tileset_red_canyon_70
+  - first:
+      213: 5125077357997103811
+    second: tileset_red_canyon_71
+  - first:
+      213: 4105302235225970679
+    second: tileset_red_canyon_72
+  - first:
+      213: -2027171496580517905
+    second: tileset_red_canyon_73
+  - first:
+      213: 6359555149108553637
+    second: tileset_red_canyon_74
+  - first:
+      213: 1663821190208340532
+    second: tileset_red_canyon_75
+  - first:
+      213: 2939842898399656288
+    second: tileset_red_canyon_76
+  - first:
+      213: 4436326254036876075
+    second: tileset_red_canyon_77
+  - first:
+      213: -4563293989796364338
+    second: tileset_red_canyon_78
+  - first:
+      213: -5742222748786638329
+    second: tileset_red_canyon_79
+  - first:
+      213: 3761990291483884693
+    second: tileset_red_canyon_80
+  - first:
+      213: -5761295706684381175
+    second: tileset_red_canyon_81
+  - first:
+      213: -3738945316408437959
+    second: tileset_red_canyon_82
+  - first:
+      213: -8617778744932162842
+    second: tileset_red_canyon_83
+  - first:
+      213: 3967920229196495876
+    second: tileset_red_canyon_84
+  - first:
+      213: -6475832758814237057
+    second: tileset_red_canyon_85
+  - first:
+      213: 8703878055761225544
+    second: tileset_red_canyon_86
+  - first:
+      213: 8814783617607975654
+    second: tileset_red_canyon_87
+  - first:
+      213: -2816023743094192765
+    second: tileset_red_canyon_88
+  - first:
+      213: 6680848266363469683
+    second: tileset_red_canyon_89
+  - first:
+      213: -1731877023563096175
+    second: tileset_red_canyon_90
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 155
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: tileset_red_canyon_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1830
+        width: 168
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be35871db79bebd20800000000000000
+      internalID: 3296275918728221675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_1
+      rect:
+        serializedVersion: 2
+        x: 247
+        y: 1829
+        width: 164
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e73469aa35e55fbb0800000000000000
+      internalID: -4902908905885645954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_2
+      rect:
+        serializedVersion: 2
+        x: 444
+        y: 1832
+        width: 165
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 709d0b52293b430c0800000000000000
+      internalID: -4596851879359489785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_3
+      rect:
+        serializedVersion: 2
+        x: 643
+        y: 1831
+        width: 165
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2149d9069a3123060800000000000000
+      internalID: 6931624394667955218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_4
+      rect:
+        serializedVersion: 2
+        x: 843
+        y: 1842
+        width: 164
+        height: 153
+      alignment: 9
+      pivot: {x: 0.46595055, y: 0.49334487}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3115037800c4c1e20800000000000000
+      internalID: 3322614190244385043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_5
+      rect:
+        serializedVersion: 2
+        x: 1038
+        y: 1838
+        width: 168
+        height: 157
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32238a3e1f01ef550800000000000000
+      internalID: 6196408768400994851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_6
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 1832
+        width: 166
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50cc4b97daedf28c0800000000000000
+      internalID: -4021751105565963259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_7
+      rect:
+        serializedVersion: 2
+        x: 1437
+        y: 1829
+        width: 165
+        height: 166
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 314943c9277ee0f30800000000000000
+      internalID: 4543823553496388627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_8
+      rect:
+        serializedVersion: 2
+        x: 1638
+        y: 1828
+        width: 161
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dd8f1295b62ae780800000000000000
+      internalID: -8653061172756509227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_9
+      rect:
+        serializedVersion: 2
+        x: 1836
+        y: 1828
+        width: 164
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbae9e9a4296e07f0800000000000000
+      internalID: -644462090476983617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_10
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 1629
+        width: 163
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92dd92efb5442490800000000000000
+      internalID: -7772010366491569506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_11
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 1628
+        width: 166
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7fde2ce58d9efdc50800000000000000
+      internalID: 6692324686807887351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_12
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 1630
+        width: 169
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7256f6801d818500800000000000000
+      internalID: 396753344308597374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_13
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 1630
+        width: 165
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9daf950494611fb90800000000000000
+      internalID: -7209957024575391015
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_14
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1628
+        width: 167
+        height: 172
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd8966cbfe10258f0800000000000000
+      internalID: -553377675043497765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_15
+      rect:
+        serializedVersion: 2
+        x: 1039
+        y: 1627
+        width: 169
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33783db0fa46ef430800000000000000
+      internalID: 3818600237037225779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_16
+      rect:
+        serializedVersion: 2
+        x: 1239
+        y: 1628
+        width: 163
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b7a85d8abef1eba0800000000000000
+      internalID: -6061283546275207247
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_17
+      rect:
+        serializedVersion: 2
+        x: 1438
+        y: 1628
+        width: 165
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7830dbbb418c02d70800000000000000
+      internalID: 9016426445370360711
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_18
+      rect:
+        serializedVersion: 2
+        x: 1636
+        y: 1628
+        width: 168
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30b3985fd88d8fc10800000000000000
+      internalID: 2087656531507624707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_19
+      rect:
+        serializedVersion: 2
+        x: 1837
+        y: 1627
+        width: 162
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc485ec6d723ac00800000000000000
+      internalID: 910615353197350084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_20
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1427
+        width: 171
+        height: 170
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 251b4b1aa8d5ea710800000000000000
+      internalID: 1706404158819840338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_21
+      rect:
+        serializedVersion: 2
+        x: 242
+        y: 1429
+        width: 171
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b71d582ee1c4b760800000000000000
+      internalID: 7472810910338062264
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_22
+      rect:
+        serializedVersion: 2
+        x: 445
+        y: 1424
+        width: 166
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 012ba62c636e2c680800000000000000
+      internalID: -8736167204280946160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_23
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1425
+        width: 168
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e77be64916dbb0870800000000000000
+      internalID: 8650215736094930814
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_24
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 1434
+        width: 171
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2c4b68c17134520800000000000000
+      internalID: 2685015214129464020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_25
+      rect:
+        serializedVersion: 2
+        x: 1047
+        y: 1434
+        width: 185
+        height: 167
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78c996d2e8acc4fc0800000000000000
+      internalID: -3509207297632396153
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_26
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 1430
+        width: 203
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94e3b831ffd3087b0800000000000000
+      internalID: -5224107401995927991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_27
+      rect:
+        serializedVersion: 2
+        x: 1511
+        y: 1432
+        width: 225
+        height: 163
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e819808cfed682840800000000000000
+      internalID: 5199526646419853710
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_28
+      rect:
+        serializedVersion: 2
+        x: 1775
+        y: 1431
+        width: 226
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eed2cb8818f47b60800000000000000
+      internalID: 7743086443664432867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_29
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 1229
+        width: 172
+        height: 177
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9ae65bd00695d370800000000000000
+      internalID: 8346742414825155226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_30
+      rect:
+        serializedVersion: 2
+        x: 240
+        y: 1227
+        width: 173
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1c89ea5d1329e7800800000000000000
+      internalID: 612087342105008321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_31
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 1227
+        width: 169
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0353b4960aada3d0800000000000000
+      internalID: -3193709615494507765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_32
+      rect:
+        serializedVersion: 2
+        x: 640
+        y: 1227
+        width: 169
+        height: 175
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 852329f8675ff77c0800000000000000
+      internalID: -4071265648555969960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_33
+      rect:
+        serializedVersion: 2
+        x: 840
+        y: 1230
+        width: 168
+        height: 173
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb12b3db4b79bc9e0800000000000000
+      internalID: -1600018440075402820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_34
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 1232
+        width: 167
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e30b17f74aebe3250800000000000000
+      internalID: 5926383773388222526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_35
+      rect:
+        serializedVersion: 2
+        x: 1257
+        y: 1230
+        width: 336
+        height: 165
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ff3b649470c314e0800000000000000
+      internalID: -2012053001565683727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_36
+      rect:
+        serializedVersion: 2
+        x: 1646
+        y: 1228
+        width: 342
+        height: 162
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56d8c234444d354e0800000000000000
+      internalID: -1994016820345139867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_37
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 1032
+        width: 170
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3327c8894e0ca8700800000000000000
+      internalID: 543458793095983667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_38
+      rect:
+        serializedVersion: 2
+        x: 243
+        y: 1030
+        width: 170
+        height: 182
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18c4aece0fbf266c0800000000000000
+      internalID: -4151478894296675199
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_39
+      rect:
+        serializedVersion: 2
+        x: 443
+        y: 1032
+        width: 163
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96dec6bee3fe20350800000000000000
+      internalID: 5981606308618235241
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_40
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 1034
+        width: 167
+        height: 179
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03d4b95c88930a130800000000000000
+      internalID: 3575921363725798704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_41
+      rect:
+        serializedVersion: 2
+        x: 841
+        y: 1039
+        width: 168
+        height: 143
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31087cde53008640800000000000000
+      internalID: 5080064085634580798
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_42
+      rect:
+        serializedVersion: 2
+        x: 1041
+        y: 1004
+        width: 351
+        height: 200
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61298db1714a8f590800000000000000
+      internalID: -7640176348675665386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_43
+      rect:
+        serializedVersion: 2
+        x: 1435
+        y: 1040
+        width: 164
+        height: 138
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1950de092d5752f30800000000000000
+      internalID: 4550172545762788753
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_44
+      rect:
+        serializedVersion: 2
+        x: 1642
+        y: 1038
+        width: 154
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc66f9d732700dc0800000000000000
+      internalID: -3674811711728751420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_45
+      rect:
+        serializedVersion: 2
+        x: 1852
+        y: 1054
+        width: 133
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abd37e068776c9d40800000000000000
+      internalID: 5592458604006817210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_46
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 825
+        width: 366
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50911734f350c0680800000000000000
+      internalID: -8787643003634116347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_47
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 848
+        width: 301
+        height: 120
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8685d41d41f029e40800000000000000
+      internalID: 5661604263643404392
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_48
+      rect:
+        serializedVersion: 2
+        x: 769
+        y: 842
+        width: 377
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9ccb2c816b6730c0800000000000000
+      internalID: -4596086828000621412
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_49
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 840
+        width: 409
+        height: 133
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9df94890e9fc3ad30800000000000000
+      internalID: 4441621935188910041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_50
+      rect:
+        serializedVersion: 2
+        x: 1617
+        y: 841
+        width: 386
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdaa0fe90435d72e0800000000000000
+      internalID: -2126451912039421221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_51
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 648
+        width: 567
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992598615290109c0800000000000000
+      internalID: -3962876142212787559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_52
+      rect:
+        serializedVersion: 2
+        x: 641
+        y: 641
+        width: 168
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5728af3322e5157f0800000000000000
+      internalID: -625615372233833867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_53
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 641
+        width: 172
+        height: 152
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7623658e231a2e360800000000000000
+      internalID: 7197492394509873767
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_54
+      rect:
+        serializedVersion: 2
+        x: 1064
+        y: 641
+        width: 115
+        height: 154
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f81b95853c18803e0800000000000000
+      internalID: -2087275751285345905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_55
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 641
+        width: 111
+        height: 155
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eec6c8b0a901baca0800000000000000
+      internalID: -6004687424363664146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_56
+      rect:
+        serializedVersion: 2
+        x: 1467
+        y: 641
+        width: 107
+        height: 147
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d5ef009a89e2e30800000000000000
+      internalID: 4480686530913787272
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_57
+      rect:
+        serializedVersion: 2
+        x: 1656
+        y: 642
+        width: 121
+        height: 144
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62cd11a2c6a8a7250800000000000000
+      internalID: 5943214855435705382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_58
+      rect:
+        serializedVersion: 2
+        x: 1860
+        y: 640
+        width: 108
+        height: 148
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea344a9f5ba098090800000000000000
+      internalID: -8031876683744918610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_59
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 450
+        width: 167
+        height: 161
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ed9f6d8bcd2cd10800000000000000
+      internalID: 2144519059020570248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_60
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 438
+        width: 167
+        height: 178
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e827436aa584a55f0800000000000000
+      internalID: -767221232340536690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_61
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 483
+        width: 169
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ad4748e366d60990800000000000000
+      internalID: -7420007611459220064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_62
+      rect:
+        serializedVersion: 2
+        x: 665
+        y: 442
+        width: 109
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68b87240ea1f525a0800000000000000
+      internalID: -6546560753616843898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_63
+      rect:
+        serializedVersion: 2
+        x: 853
+        y: 442
+        width: 139
+        height: 164
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d28d501e891692b0800000000000000
+      internalID: -5578242990501166377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_64
+      rect:
+        serializedVersion: 2
+        x: 1050
+        y: 448
+        width: 142
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a614738628de1a970800000000000000
+      internalID: 8764547494189678954
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_65
+      rect:
+        serializedVersion: 2
+        x: 1250
+        y: 448
+        width: 140
+        height: 134
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3fb3a72fab51aed60800000000000000
+      internalID: 7920166787360635891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_66
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 448
+        width: 140
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecbff5da82e88ea80800000000000000
+      internalID: -8437337596520039474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_67
+      rect:
+        serializedVersion: 2
+        x: 1648
+        y: 449
+        width: 142
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01e0337c0f60c48b0800000000000000
+      internalID: -5166747041296871920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_68
+      rect:
+        serializedVersion: 2
+        x: 1847
+        y: 448
+        width: 140
+        height: 131
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c92cd3def6bf03040800000000000000
+      internalID: 4625473275449688732
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_69
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 448
+        width: 17
+        height: 28
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d963ebc2c4780f30800000000000000
+      internalID: 4542008604196301271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_70
+      rect:
+        serializedVersion: 2
+        x: 560
+        y: 462
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7d6280d235126430800000000000000
+      internalID: 3774602745680653691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_71
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 257
+        width: 150
+        height: 97
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ca90d904beef1740800000000000000
+      internalID: 5125077357997103811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_72
+      rect:
+        serializedVersion: 2
+        x: 255
+        y: 280
+        width: 145
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f7d242d1a6f8f830800000000000000
+      internalID: 4105302235225970679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_73
+      rect:
+        serializedVersion: 2
+        x: 448
+        y: 258
+        width: 156
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fef6587a34a0ed3e0800000000000000
+      internalID: -2027171496580517905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_74
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 257
+        width: 147
+        height: 92
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a72f18b6bda14850800000000000000
+      internalID: 6359555149108553637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_75
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 258
+        width: 91
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432c224ae84171710800000000000000
+      internalID: 1663821190208340532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_76
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 258
+        width: 119
+        height: 126
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 069f0964a8b6cc820800000000000000
+      internalID: 2939842898399656288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_77
+      rect:
+        serializedVersion: 2
+        x: 1258
+        y: 257
+        width: 126
+        height: 132
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2b7b9f293ff09d30800000000000000
+      internalID: 4436326254036876075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_78
+      rect:
+        serializedVersion: 2
+        x: 1462
+        y: 258
+        width: 112
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecf338c2b4ceba0c0800000000000000
+      internalID: -4563293989796364338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_79
+      rect:
+        serializedVersion: 2
+        x: 1663
+        y: 258
+        width: 105
+        height: 136
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 702c76565d68f40b0800000000000000
+      internalID: -5742222748786638329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_80
+      rect:
+        serializedVersion: 2
+        x: 1857
+        y: 258
+        width: 116
+        height: 140
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59c7d5cfc36453430800000000000000
+      internalID: 3761990291483884693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_81
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 55
+        width: 64
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90828155414cb00b0800000000000000
+      internalID: -5761295706684381175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_82
+      rect:
+        serializedVersion: 2
+        x: 295
+        y: 55
+        width: 65
+        height: 169
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9335dd46b099c1cc0800000000000000
+      internalID: -3738945316408437959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_83
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 55
+        width: 62
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e22863f3ef776880800000000000000
+      internalID: -8617778744932162842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_84
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 55
+        width: 66
+        height: 168
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40cf75eec62e01730800000000000000
+      internalID: 3967920229196495876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_85
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 75
+        width: 137
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7e1a029a683126a0800000000000000
+      internalID: -6475832758814237057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_86
+      rect:
+        serializedVersion: 2
+        x: 1051
+        y: 87
+        width: 139
+        height: 86
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84727f10af26ac870800000000000000
+      internalID: 8703878055761225544
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_87
+      rect:
+        serializedVersion: 2
+        x: 1266
+        y: 97
+        width: 104
+        height: 59
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e2c47b5ff6645a70800000000000000
+      internalID: 8814783617607975654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_88
+      rect:
+        serializedVersion: 2
+        x: 1463
+        y: 93
+        width: 111
+        height: 76
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3850ec953597be8d0800000000000000
+      internalID: -2816023743094192765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_89
+      rect:
+        serializedVersion: 2
+        x: 1666
+        y: 97
+        width: 101
+        height: 65
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37ff0e20a1427bc50800000000000000
+      internalID: 6680848266363469683
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: tileset_red_canyon_90
+      rect:
+        serializedVersion: 2
+        x: 1863
+        y: 0
+        width: 185
+        height: 171
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19f5cdfd50327f7e0800000000000000
+      internalID: -1731877023563096175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f6c6da04ac366334ba7f5e6e81b04cb1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      tileset_red_canyon_0: 3296275918728221675
+      tileset_red_canyon_1: -4902908905885645954
+      tileset_red_canyon_10: -7772010366491569506
+      tileset_red_canyon_11: 6692324686807887351
+      tileset_red_canyon_12: 396753344308597374
+      tileset_red_canyon_13: -7209957024575391015
+      tileset_red_canyon_14: -553377675043497765
+      tileset_red_canyon_15: 3818600237037225779
+      tileset_red_canyon_16: -6061283546275207247
+      tileset_red_canyon_17: 9016426445370360711
+      tileset_red_canyon_18: 2087656531507624707
+      tileset_red_canyon_19: 910615353197350084
+      tileset_red_canyon_2: -4596851879359489785
+      tileset_red_canyon_20: 1706404158819840338
+      tileset_red_canyon_21: 7472810910338062264
+      tileset_red_canyon_22: -8736167204280946160
+      tileset_red_canyon_23: 8650215736094930814
+      tileset_red_canyon_24: 2685015214129464020
+      tileset_red_canyon_25: -3509207297632396153
+      tileset_red_canyon_26: -5224107401995927991
+      tileset_red_canyon_27: 5199526646419853710
+      tileset_red_canyon_28: 7743086443664432867
+      tileset_red_canyon_29: 8346742414825155226
+      tileset_red_canyon_3: 6931624394667955218
+      tileset_red_canyon_30: 612087342105008321
+      tileset_red_canyon_31: -3193709615494507765
+      tileset_red_canyon_32: -4071265648555969960
+      tileset_red_canyon_33: -1600018440075402820
+      tileset_red_canyon_34: 5926383773388222526
+      tileset_red_canyon_35: -2012053001565683727
+      tileset_red_canyon_36: -1994016820345139867
+      tileset_red_canyon_37: 543458793095983667
+      tileset_red_canyon_38: -4151478894296675199
+      tileset_red_canyon_39: 5981606308618235241
+      tileset_red_canyon_4: 3322614190244385043
+      tileset_red_canyon_40: 3575921363725798704
+      tileset_red_canyon_41: 5080064085634580798
+      tileset_red_canyon_42: -7640176348675665386
+      tileset_red_canyon_43: 4550172545762788753
+      tileset_red_canyon_44: -3674811711728751420
+      tileset_red_canyon_45: 5592458604006817210
+      tileset_red_canyon_46: -8787643003634116347
+      tileset_red_canyon_47: 5661604263643404392
+      tileset_red_canyon_48: -4596086828000621412
+      tileset_red_canyon_49: 4441621935188910041
+      tileset_red_canyon_5: 6196408768400994851
+      tileset_red_canyon_50: -2126451912039421221
+      tileset_red_canyon_51: -3962876142212787559
+      tileset_red_canyon_52: -625615372233833867
+      tileset_red_canyon_53: 7197492394509873767
+      tileset_red_canyon_54: -2087275751285345905
+      tileset_red_canyon_55: -6004687424363664146
+      tileset_red_canyon_56: 4480686530913787272
+      tileset_red_canyon_57: 5943214855435705382
+      tileset_red_canyon_58: -8031876683744918610
+      tileset_red_canyon_59: 2144519059020570248
+      tileset_red_canyon_6: -4021751105565963259
+      tileset_red_canyon_60: -767221232340536690
+      tileset_red_canyon_61: -7420007611459220064
+      tileset_red_canyon_62: -6546560753616843898
+      tileset_red_canyon_63: -5578242990501166377
+      tileset_red_canyon_64: 8764547494189678954
+      tileset_red_canyon_65: 7920166787360635891
+      tileset_red_canyon_66: -8437337596520039474
+      tileset_red_canyon_67: -5166747041296871920
+      tileset_red_canyon_68: 4625473275449688732
+      tileset_red_canyon_69: 4542008604196301271
+      tileset_red_canyon_7: 4543823553496388627
+      tileset_red_canyon_70: 3774602745680653691
+      tileset_red_canyon_71: 5125077357997103811
+      tileset_red_canyon_72: 4105302235225970679
+      tileset_red_canyon_73: -2027171496580517905
+      tileset_red_canyon_74: 6359555149108553637
+      tileset_red_canyon_75: 1663821190208340532
+      tileset_red_canyon_76: 2939842898399656288
+      tileset_red_canyon_77: 4436326254036876075
+      tileset_red_canyon_78: -4563293989796364338
+      tileset_red_canyon_79: -5742222748786638329
+      tileset_red_canyon_8: -8653061172756509227
+      tileset_red_canyon_80: 3761990291483884693
+      tileset_red_canyon_81: -5761295706684381175
+      tileset_red_canyon_82: -3738945316408437959
+      tileset_red_canyon_83: -8617778744932162842
+      tileset_red_canyon_84: 3967920229196495876
+      tileset_red_canyon_85: -6475832758814237057
+      tileset_red_canyon_86: 8703878055761225544
+      tileset_red_canyon_87: 8814783617607975654
+      tileset_red_canyon_88: -2816023743094192765
+      tileset_red_canyon_89: 6680848266363469683
+      tileset_red_canyon_9: -644462090476983617
+      tileset_red_canyon_90: -1731877023563096175
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

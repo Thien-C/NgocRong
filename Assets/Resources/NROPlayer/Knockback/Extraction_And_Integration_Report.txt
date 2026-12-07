@@ -1,0 +1,95 @@
+﻿PLAYER BOSS-HIT REACTION SPRITES â€” EXTRACTION AND INTEGRATION
+Date: 2026-12-07
+Source atlas: Assets/Resources/Pics/knockback.png
+
+SOURCE CHECK
+- Source PNG: 1122 x 1402 px, RGBA with transparent pixels; Unity importer has alpha transparency enabled.
+- The existing Unity Sprite Mode is Multiple with 20 sprites, named knockback_0 through knockback_19.
+- The layout is 4 columns x 5 rows, row-major, 280 x 280 px per cell. The source importer uses Point filtering.
+- Visible character bounds exceed the requested 64 x 64 output. The artwork was reduced uniformly from each full 280 x 280 cell to 64 x 64 using nearest-neighbor sampling. No frame was redrawn, stretched non-uniformly, or synthesized.
+- Source cell coordinates use top-left image origin: source frame i starts at x=(i mod 4)*280, y=floor(i/4)*280. Thus the first row has y=0, then 280, 560, 840 and 1120; columns have x=0, 280, 560, 840. The final two pixels at the right and bottom are outside the sliced cells.
+- Thresholded visible art bounds within a cell span about 129-211 px wide and 87-184 px tall. Full-cell resizing gives an estimated 30-48 px character width and 20-42 px height, fitting the existing Player's visible idle sprite (about 27 x 37 px). Lower alpha antialias pixels remain intact in the exported image.
+- Whole cells were resized instead of trimming the transparent margins. This preserves the source atlas registration and gives every frame the same canvas/pivot. At PPU 68, the rendered character height is close to the existing NROPlayer idle sprite (source idle visible bounds about 37 px tall in a 64 px canvas).
+- Output sprites retain alpha; import settings use Sprite/Single, 64 x 64, PPU 68, pivot (0.5, 6/64), Point filter, no mipmaps, and Uncompressed texture data.
+
+FRAME MAP (SOURCE INDEX -> OUTPUT)
+00 -> hitreaction_0: first recoil pose.
+01-03 -> knockback_0-2: launched/recoiling poses.
+04-06 -> flying_0-2: airborne tumble.
+07 -> falling_0: descending pose.
+08 -> groundimpact_0: first ground-contact pose. This is one pose, not a separate impact effect.
+09-15 -> lyingdown_0-6: prone/lying sequence.
+16-18 -> gettingup_0-2: pushing up and rising.
+19 -> recovery_0: standing recovery pose.
+
+There is no separate hit spark, dust puff, or ground-impact effect in the source sheet. Those effects were not invented. HitReaction, Falling, GroundImpact, and Recovery therefore each contain one genuine source pose.
+
+OUTPUT FILES
+- Frames: Assets/Resources/NROPlayer/Knockback/Frames/ (20 individual 64 x 64 PNGs).
+- Combined 4 x 5 normalized sheet: Assets/Resources/NROPlayer/Knockback/Sheets/PlayerKnockback_sheet.png.
+- Review image on checkerboard: Assets/Resources/NROPlayer/Knockback/Review/Knockback_Preview.png.
+- Animation Clips: Assets/Animation/PlayerDamage/{HitReaction,Knockback,Flying,Falling,GroundImpact,LyingDown,GettingUp,Recovery}.anim.
+- The Recovery clip is an extra clip for the distinct last pose; the original requested seven clip names are all present.
+- No Animator Controller was added. Player visuals are driven by PlayerAnimator2D, not an Animator Controller, so the clips are organized for reference/editing while the same frames and timing are played by the existing PlayerAnimator2D runtime path.
+
+TIMELINE
+Total hit-to-recovery duration: 2.00 seconds. All clips are one-shot (Loop Time off).
+- HitReaction: 1 frame, 0.15 s.
+- Knockback: 3 frames, 0.40 s.
+- Flying: 3 frames, 0.18 s.
+- Falling: 1 frame, 0.17 s.
+- GroundImpact: 1 frame, 0.05 s.
+- LyingDown: 7 frames, 0.60 s.
+- GettingUp: 3 frames, 0.40 s.
+- Recovery: 1 frame, 0.05 s.
+
+GAMEPLAY INTEGRATION
+- Assets/Scripts/PlayerAnimator2D.cs loads the eight frame groups from Resources/NROPlayer/Knockback/Frames and displays them over the regular animation while the reaction sequence is active. Ape form is excluded because the supplied artwork depicts the regular Goku character.
+- Assets/Scripts/PlayerController2D.cs adds ApplyBossHitReaction: it locks normal control for 2 seconds, cancels combat actions, plays the reaction, and starts a brief knockback motion.
+- Assets/Scripts/PlayerMovement2D.cs preserves the movement lock while allowing the physics impulse/arc; regular movement behavior resumes when the two-second recovery ends.
+- At the time of the original integration, charge, stomp, beam, and shockwave could trigger the response. The latest correction restricts this to charge and stomp only; see the update below.
+- Existing ApplyStun remains available and unchanged. Player damage, HP, and normal control values were not edited.
+
+VERIFICATION
+- Unity imported all 20 frames as 64 x 64 Sprite assets; observed one frame importer: Sprite/Single, PPU 68, pivot pixel coordinate (32, 6), Point filter.
+- Unity loaded all 8 clips; observed clip lengths exactly matching the timeline above and Loop Time false for every clip.
+- PlayerDamage scripts compiled through Unity RunCommand with no compilation errors. Asset validation found 20/20 valid 64 x 64 sprites and 8/8 valid one-shot clips, total clip length 2.00 s.
+- Level_02 Play Mode: ApplyBossHitReaction returned true on the live Player, set stunned true, and selected hitreaction_0. A later sample after the two-second sequence showed stun false, normal idle sprite restored and the player back on the ground. Time.timeScale remained 1. The Player reached 0 HP in a separate uncontrolled scene run, so it was restored only for an isolated reaction probe.
+- Unity Console after the final Play Mode run contained 0 Errors and 0 Warnings. Scene was not saved from Play Mode; pre-existing dirty scene state was left untouched.
+
+FILES MODIFIED FOR INTEGRATION
+- Assets/Scripts/PlayerAnimator2D.cs
+- Assets/Scripts/PlayerController2D.cs
+- Assets/Scripts/PlayerMovement2D.cs
+- Assets/Scripts/DodoriaBoss2D.cs
+- New frame/sheet/review/clip assets are listed above.
+
+
+RECUT AND LEVEL_02 TARGETING FIX — 2026-12-07
+
+The updated source atlas was re-read at 1122 x 1402 px, RGBA with alpha. It still contains 20 poses in 4 columns x 5 rows. The previous extraction scaled each full 280 x 280 cell, leaving grounded artwork roughly 40–50 output pixels above the shared pivot. This has been corrected:
+- Each frame is cropped to its alpha-visible bounds (alpha threshold 16 with a 2 source-pixel safety margin), then uniformly scaled by 64/280 using nearest-neighbor sampling.
+- Every pose is centered horizontally and its visible bottom is aligned to output row 58, matching the shared pivot at (32, 6) pixels. The seven lying poses now sit at the same ground line as the rest of the sequence.
+- All 20 output PNGs remain 64 x 64 RGBA with transparent padding. Existing filenames and .meta files were retained so resource paths and GUIDs remain stable.
+- The previous frame PNGs were copied to Review/Before_Recut/ before replacing them. The combined sheet and checkerboard preview were regenerated.
+- No pose was synthesized; all 20 remain direct crops from the supplied atlas. Phase map and two-second timings remain unchanged.
+
+GAMEPLAY ROOT CAUSE FOUND
+The Play Mode scene contained two temporary diagnostic GameObjects named TemporaryBossHitProbe and TemporaryBossHitProbeVisual at x=35-40. They had the same PlayerController2D and PlayerHealth2D components as the real Player. Several systems used FindAnyObjectByType and did not resolve the canonical Player by identity, so they could track one of these remote objects instead. After falling out of view, the probes were also outside every falling-rock drop zone.
+
+FIXES
+- Added PlayerHealth2D.FindController()/FindPlayer(), which selects the canonical Player object by name (Player or Player(Clone)) or Player tag before returning its controller and health.
+- Updated CameraFollow2D, GameBootstrap2D, DodoriaBoss2D, GravitySoldier2D, FallingRockHazard2D, Level2Manager2D, MobController2D, BossGinyu2D, and PlayerStatusHUD2D to use the identity-based lookup.
+- Only Dodoria BullCharge and GroundStomp now cause player launch/stun. Mouth Beam keeps its existing damage but no longer starts the launch/stun sequence. Shockwaves are the traveling part of GroundStomp and retain that attack reaction. Damage values and attack timing remain unchanged.
+
+Updated source files: Assets/Scripts/PlayerHealth2D.cs, PlayerStatusHUD2D.cs, Level2Manager2D.cs, GravitySoldier2D.cs, MobController2D.cs, DodoriaBoss2D.cs, FallingRockHazard2D.cs, BossGinyu2D.cs, CameraFollow2D.cs, and GameBootstrap2D.cs. The earlier PlayerAnimator2D.cs, PlayerController2D.cs, and PlayerMovement2D.cs behavior/timing remains unchanged.
+
+POST-FIX PLAY MODE CHECK - 2026-12-07
+
+- The two debug probe GameObjects were removed from the open Level_02 scene. The saved Assets/Scenes/Level_02.unity did not contain them; the scene was not saved during this task.
+- Unity compiled the changed scripts and loaded all 20 recut frame textures as 64 x 64, Point-filtered sprites at 68 PPU. All eight animation clips remained present and one-shot; the prior verified total sequence remains 2.00 seconds.
+- Clean Level_02 run: the real Player was the only player object resolved by the helper. A nearby melee soldier approached and damaged the Player (HP dropped from 100 to 61), confirming mob AI had a valid target.
+- Isolated hazard check: with the Player placed near existing drop zones at x=-18 and mobs temporarily disabled for test safety, two FallingRock2D objects spawned at x=-10.80 and x=-13.57. Spawn interval, warning duration, speed and damage settings were not changed.
+- Boss-room check: after moving the controlled Player past the existing arena trigger, the boss entered Telegraph and FortressArenaGate became active with its collider enabled. Time.timeScale remained 1.
+- Unity Console after gameplay checks: 0 errors. A later single warning came from Unity AI Toolkit cloud account access timing out (editor package/network warning, not a gameplay script). Play Mode was stopped; test-only position, health and component changes were not saved.
+- The knockback preview shows the grounded pose sequence bottom-aligned on the common pivot. The editor scene remains dirty from pre-existing work plus removal of the two test probes; it was not saved.

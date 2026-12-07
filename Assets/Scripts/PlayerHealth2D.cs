@@ -19,6 +19,26 @@ public class PlayerHealth2D : MonoBehaviour
     public event Action<int, int> OnHealthChanged;
     public event Action OnDied;
 
+    // Health-only probe objects can exist during editor diagnostics; gameplay systems
+    // must always resolve the controlled player rather than an arbitrary health component.
+    public static PlayerController2D FindController()
+    {
+        PlayerController2D[] controllers = FindObjectsByType<PlayerController2D>();
+        foreach (PlayerController2D controller in controllers)
+        {
+            if (controller != null && (controller.gameObject.name == "Player" ||
+                controller.gameObject.name.StartsWith("Player(") || controller.CompareTag("Player")))
+                return controller;
+        }
+        return null;
+    }
+
+    public static PlayerHealth2D FindPlayer()
+    {
+        PlayerController2D controller = FindController();
+        return controller != null ? controller.GetComponent<PlayerHealth2D>() : null;
+    }
+
     private void Awake()
     {
         maxHealth = Mathf.Max(1, maxHealth);
@@ -47,7 +67,10 @@ public class PlayerHealth2D : MonoBehaviour
             flashRoutine = StartCoroutine(PlayHitFlash());
 
         if (currentHealth <= 0)
+        {
+            GameAudio2D.Play(GameSfx2D.PlayerDeath, 0.9f);
             OnDied?.Invoke();
+        }
     }
 
     public void Heal(int amount)

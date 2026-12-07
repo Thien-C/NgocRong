@@ -1,0 +1,37 @@
+Level_02 Mob + Dodoria asset audit
+Date: 2026-12-07
+
+Scope
+- Audited Assets/Resources/Mobs/frieza_melee, frieza_ranged, RedTrooper, EliteSoldier.
+- Audited Assets/Resources/Bosses/Dodoria, including Generated and Review.
+- Searched Assets for legacy folder strings, Resources.Load/Resources.LoadAll usage, and GUID references in serialized assets/scenes.
+- Level_02 scene has six serialized GravitySoldier2D objects and one Boss_Dodoria. No mob prefab is used by these six scene entries; runtime visuals/animation are configured by GravitySoldier2D.
+
+Changes
+- Replaced the six Level_02 serialized mob preview sprites: three melee roles now use Mobs/RedTrooper/Frames/idle_0; three ranged roles use Mobs/EliteSoldier/Frames/idle_0.
+- Replaced Boss_Dodoria's embedded preview sprite with Bosses/Dodoria/Generated/idle_0.
+- Updated DodoriaBoss2D.RefreshPreviewSprite and NroLevel2SetupTool to use the Generated idle frame, avoiding reintroduction of the root-level older preview frame.
+- Archived the two unused legacy frame folders under this directory after clearing their scene GUID references and confirming there were no code path loads. All 20 original PNGs (10 per folder), their PNG metas, and archived copies of the two original folder metas are retained. Existing archived child-file GUIDs were preserved.
+- Archived 13 unused root-level Dodoria frame exports (Beam 2, Charge 2, Hurt 1, Idle 2, Move 2, Stomp 2, Stun 2) with their metas after confirming no remaining GUID or direct resource-path references. The two source atlases remain in place.
+- No mob gameplay, AI, stats, collider, Rigidbody, or spawn code was changed.
+- Dodoria Generated and Review directories were kept in place. Runtime scripts, animation clips, and editor setup refer to those locations; moving them would change Resources paths and risk references.
+
+Retained asset inventory
+- Roll-up for the requested mob + Dodoria systems: 131 PNGs retained in RedTrooper, EliteSoldier, Dodoria/Generated, and Dodoria/Review; 25 Animation Clips; 5 Animator Controllers; 3 text reports.
+- Archived old exports: 33 PNGs total (20 Frieza mob frames + 13 root-level Dodoria frames) with all 33 corresponding PNG .meta files. Original folder meta contents are retained as text files alongside Unity's new archive-folder metas.
+- RedTrooper: 27 PNG files, 7 Animation Clips, 2 Animator Controllers. Frame counts: Idle 4, Run 4, Attack 3, Hurt 5, Dying 2. Effects: MeleeEffect and DeathEffect assets retained.
+- EliteSoldier: 31 PNG files, 8 Animation Clips, 2 Animator Controllers. Frame counts: Idle 4, Run 4, Shoot 3, Hurt 3, Dying 4. ShootEffect, MuzzleFlash, and Explosion assets retained.
+- Dodoria/Generated: 51 PNG files and 2 text reports retained. Character frame counts: Idle 5, Move 5, Charge 3, Energy Beam 4, Hurt 3, Stun 5, Stomp 6, Dying 5. Effects: Shockwave 2 and Dust 3.
+- Dodoria/Review: 22 PNG files and 1 report retained for reference; not moved or deleted.
+- Dodoria Animation Clips and controller remain under Assets/Animation/Dodoria; their paths and GUIDs are unchanged.
+
+Known source limitations
+- RedTrooper has only 2 extracted Dying frames compared with the original requested 4.
+- EliteSoldier has only 3 extracted Hurt frames compared with the original requested 6.
+- These frames were not fabricated or duplicated. Runtime sequences use the available source frame counts; the limitations remain visible in this report.
+
+Archive rationale
+- Previous old-frame PNG GUIDs were referenced by Level_02 preview SpriteRenderers. Those six references were updated to the correct new idle sprites and the scene was saved.
+- After the replacement, no direct serialized GUID references or Resources.Load paths remain for the old frieza_melee/frieza_ranged frame folders. The files were archived rather than deleted.
+- Other root-level Dodoria source/reference files, Generated, and Review remain untouched because they are source assets or still referenced/needed.
+- The 13 archived Dodoria frame exports are superseded by the used Generated frames; the source atlases Dodoria.png and Dodoria_1.png were retained.

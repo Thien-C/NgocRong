@@ -151,7 +151,6 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
     private void Start()
     {
         EnsureInitialized();
-        SnapToGround();
         spawnPosition = transform.position;
         patrolTargetX = ClampWalkX(spawnPosition.x + Random.Range(-patrolRadius, patrolRadius));
         FindPlayer();
@@ -237,21 +236,9 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
         }
     }
 
-    private void SnapToGround()
-    {
-        RaycastHit2D[] hits = Physics2D.RaycastAll(transform.position + Vector3.up * 2.5f, Vector2.down, 8f);
-        foreach (RaycastHit2D hit in hits)
-        {
-            if (hit.collider == null || hit.collider.isTrigger)
-                continue;
-            transform.position = new Vector3(transform.position.x, hit.point.y + 0.02f, transform.position.z);
-            break;
-        }
-    }
-
     private void FindPlayer()
     {
-        PlayerHealth2D ph = FindAnyObjectByType<PlayerHealth2D>();
+        PlayerHealth2D ph = PlayerHealth2D.FindPlayer();
         if (ph != null)
         {
             playerHealth = ph;
@@ -528,6 +515,7 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
         Sprite projectileSprite = shootEffectFrames != null && shootEffectFrames.Length > 0 ? shootEffectFrames[0] : null;
         Sprite impactSprite = shootEffectFrames != null && shootEffectFrames.Length > 1 ? shootEffectFrames[1] : null;
         EnergyBolt2D.Spawn(muzzlePos, dir, 7.2f, attackDamage, new Color(1f, 0.36f, 0.24f, 1f), projectileSprite, impactSprite);
+        GameAudio2D.Play(GameSfx2D.MobRangedShot, 0.78f);
 
         yield return new WaitForSeconds(0.22f);
         if (state == State.Attack)
@@ -540,6 +528,7 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
         if (state == State.Dead || duration <= 0f)
             return;
 
+        bool wasStunned = state == State.Stunned && Time.time < stunnedUntil;
         if (actionRoutine != null)
         {
             StopCoroutine(actionRoutine);
@@ -552,6 +541,8 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
 
         stunnedUntil = Mathf.Max(stunnedUntil, Time.time + duration);
         state = State.Stunned;
+        if (!wasStunned)
+            GameAudio2D.Play(GameSfx2D.Stun, 0.75f);
         if (stunRenderer != null)
         {
             stunRenderer.gameObject.SetActive(true);
@@ -618,6 +609,7 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
         if (aimLine != null)
             aimLine.enabled = false;
 
+        GameAudio2D.Play(GameSfx2D.MobDeath, 0.85f);
         state = State.Dead;
         PlayAnimation("Dying", true);
         if (stunRenderer != null)
@@ -674,6 +666,8 @@ public class GravitySoldier2D : MonoBehaviour, IDamageable2D, IStunnable2D
     {
         if (attackFrames == null || attackFrames.Length == 0 || spriteRenderer == null)
             return;
+        if (idx == 1 && role == SoldierRole.MeleeCharger)
+            GameAudio2D.Play(GameSfx2D.MobMeleeSwing, 0.75f);
         if (animationController != null)
         {
             string stateName = role == SoldierRole.MeleeCharger ? "Attack" : "Shoot";

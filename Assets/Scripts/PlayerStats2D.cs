@@ -34,6 +34,7 @@ public class PlayerStats2D : MonoBehaviour
     public long Power { get; private set; }
     public int SenzuCount { get; private set; }
     public bool IsApeForm { get; private set; }
+    public Vector3 RespawnPosition => respawnPosition;
     public float ApeTimeRemaining => apeTimeRemaining;
     public float ApeCooldown => apeCooldown;
     public float ApeCooldownRemaining => apeCooldownRemaining;
@@ -188,12 +189,14 @@ public class PlayerStats2D : MonoBehaviour
 
     public bool CanTransformApe()
     {
-        return !IsDead && !IsApeForm && apeCooldownRemaining <= 0f && currentKi >= apeKiCost;
+        return !GameProgress2D.AreAdvancedSkillsLocked && !IsDead && !IsApeForm &&
+               apeCooldownRemaining <= 0f && currentKi >= apeKiCost;
     }
 
     public bool CanCastSolarFlare()
     {
-        return !IsDead && solarCooldownRemaining <= 0f && currentKi >= solarKiCost;
+        return !GameProgress2D.AreAdvancedSkillsLocked && !IsDead &&
+               solarCooldownRemaining <= 0f && currentKi >= solarKiCost;
     }
 
     public bool TryBeginSolarFlare()
